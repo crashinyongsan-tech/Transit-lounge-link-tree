@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Transit Lounge Yongsan</title>
+<meta name="description" content="Luggage storage, shower and rest at Yongsan Station, Seoul. Free Seoul Station pickup with a 4+ hour pass.">
+<meta property="og:title" content="Transit Lounge Yongsan">
+<meta property="og:description" content="Luggage · Shower · Rest · Free Seoul Station Pickup (Yongsan Stn. Exit 3)">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+
+  :root{
+    --bg:#ffffff;
+    --bg-glow:#e6efff;
+    --surface:#ffffff;
+    --ink:#0f172a;
+    --ink-2:#1e293b;
+    --muted:#334155;
+    --line:#cbd5e1;
+    --line-strong:#94a3b8;
+    --accent:#1d4ed8;
+    --accent-strong:#0052ff;
+    --accent-ink:#1e40af;
+    --accent-soft:#eff6ff;
+    --dot:rgba(15,23,42,.05);
+    --chip:#f1f5f9;
+    --shadow:0 1px 2px rgba(15,23,42,.06),0 12px 26px -20px rgba(15,23,42,.42);
+    --shadow-hover:0 2px 6px rgba(15,23,42,.09),0 18px 32px -22px rgba(15,23,42,.5);
+    --primary-bg:#0052ff;
+    --primary-bg-hover:#0043d6;
+    --primary-ink:#ffffff;
+    --primary-ink-2:#e0e7ff;
+    --primary-glow:0 12px 28px -14px rgba(0,82,255,.6);
+    --brand-line:#077a3a;
+    --brand-wa:#0b7d3e;
+    --brand-kakao-bg:#FEE500;
+    --brand-kakao-ink:#3a1d1d;
+    --brand-wechat:#077a3a;
+    --brand-ig:#1e40af;
+    --font-display:"Barlow Condensed","Pretendard",system-ui,sans-serif;
+    --font-ui:Pretendard,system-ui,-apple-system,"Apple SD Gothic Neo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Microsoft YaHei","Noto Sans SC",sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1120;
+      --bg-glow:#17264f;
+      --surface:#101b30;
+        --ink:#f8fafc;
+      --ink-2:#e2e8f0;
+      --muted:#cbd5e1;
+      --line:#43546f;
+      --line-strong:#7c8ba3;
+      --accent:#a9c4ff;
+      --accent-strong:#3b82f6;
+      --accent-ink:#bfdbfe;
+        --accent-soft:rgba(59,130,246,.18);
+      --dot:rgba(241,245,249,.05);
+      --chip:rgba(148,163,184,.2);
+      --shadow:0 1px 2px rgba(0,0,0,.55),0 16px 32px -24px #000;
+      --shadow-hover:0 2px 6px rgba(0,0,0,.6),0 22px 38px -26px #000;
+      --primary-bg:#1d4ed8;
+      --primary-bg-hover:#1e40af;
+      --primary-ink:#ffffff;
+      --primary-ink-2:#dbeafe;
+      --primary-glow:0 12px 28px -12px rgba(29,78,216,.75);
+      --brand-line:#4ade80;
+      --brand-wa:#45d98a;
+      --brand-kakao-bg:#F7DE3A;
+      --brand-kakao-ink:#241a05;
+      --brand-wechat:#3ad07f;
+      --brand-ig:#93c5fd;
+    }
+  }
+
+  html{-webkit-text-size-adjust:100%}
+
+  body{
+    margin:0;
+    min-height:100vh;
+    min-height:100dvh;
+    font-family:var(--font-ui);
+    font-size:16px;
+    line-height:1.5;
+    color:var(--ink);
+    background-color:var(--bg);
+    background-image:
+      radial-gradient(120% 55% at 50% -15%, var(--bg-glow) 0%, rgba(0,0,0,0) 65%),
+      radial-gradient(var(--dot) 1px, transparent 1.2px);
+    background-size:auto, 16px 16px;
+    background-repeat:no-repeat, repeat;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  a{color:inherit}
+  img,svg{display:block}
+
+  .wrap{
+    width:100%;
+    max-width:560px;
+    margin:0 auto;
+    padding:calc(26px + env(safe-area-inset-top)) 18px calc(30px + env(safe-area-inset-bottom));
+  }
+
+  /* ---------- header ---------- */
+
+  .head{min-width:0}
+
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--font-display);
+    font-size:.8rem;
+    font-weight:700;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .eyebrow .mark{width:17px;height:17px;flex:none;color:var(--accent)}
+  .chip{
+    margin-left:auto;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    border:1.5px solid var(--line);
+    border-radius:999px;
+    padding:4px 10px 4px 9px;
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.12em;
+    color:var(--ink);
+    white-space:nowrap;
+  }
+  .chip .led{width:6px;height:6px;border-radius:50%;background:var(--accent-strong);flex:none}
+
+  h1{
+    margin:16px 0 0;
+    font-family:var(--font-display);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.012em;
+    line-height:.9;
+    overflow-wrap:anywhere;
+  }
+  h1 .l1{display:block;font-size:clamp(2.45rem,13vw,4rem)}
+  h1 .l2{
+    display:block;
+    margin-top:.42em;
+    font-size:clamp(.9rem,3.8vw,1.05rem);
+    font-weight:700;
+    letter-spacing:.4em;
+    color:var(--accent);
+  }
+
+  .handle{
+    margin:12px 0 0;
+    font-family:var(--font-display);
+    font-size:.95rem;
+    font-weight:600;
+    letter-spacing:.14em;
+    color:var(--muted);
+  }
+
+  .rule{position:relative;height:2px;margin:18px 0 0;background:var(--line)}
+  .rule::after{
+    content:"";
+    position:absolute;
+    left:0;
+    top:-2px;
+    width:40px;
+    height:4px;
+    border-radius:2px;
+    background:var(--accent-strong);
+  }
+
+  .intro{
+    margin:16px 0 0;
+    font-size:1rem;
+    font-weight:500;
+    line-height:1.55;
+    color:var(--ink-2);
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  .intro .intro-sub{
+    display:block;
+    margin-top:6px;
+    font-size:.88rem;
+    line-height:1.5;
+    color:var(--muted);
+  }
+
+  /* ---------- language tabs ---------- */
+
+  .langbar{margin:18px 0 0;display:flex;min-width:0}
+  .langscroll{
+    display:flex;
+    flex:1 1 auto;
+    gap:3px;
+    min-width:0;
+    max-width:100%;
+    padding:4px;
+    overflow-x:auto;
+    border:1.5px solid var(--line);
+    border-radius:999px;
+    background:var(--surface);
+    box-shadow:var(--shadow);
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .langscroll::-webkit-scrollbar{display:none}
+  .langscroll button{
+    flex:1 0 auto;
+    margin:0;
+    padding:8px 12px;
+    border:0;
+    border-radius:999px;
+    background:transparent;
+    color:var(--muted);
+    font-family:var(--font-ui);
+    font-size:.84rem;
+    font-weight:700;
+    letter-spacing:.03em;
+    white-space:nowrap;
+    cursor:pointer;
+    transition:background .18s ease,color .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .langscroll button:hover{color:var(--ink)}
+  .langscroll button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+  .langscroll button:focus-visible{outline:2px solid var(--accent-strong);outline-offset:2px}
+
+  /* ---------- link cards ---------- */
+
+  .links{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:11px;
+    margin:22px 0 0;
+    min-width:0;
+  }
+
+  .card{
+    position:relative;
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr) auto;
+    gap:12px;
+    align-items:start;
+    padding:16px 15px;
+    text-decoration:none;
+    color:var(--ink);
+    background:var(--surface);
+    border:1.5px solid var(--line);
+    border-radius:14px;
+    box-shadow:var(--shadow);
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,background .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    left:-1.5px;
+    top:14px;
+    bottom:14px;
+    width:4px;
+    border-radius:0 4px 4px 0;
+    background:var(--accent-strong);
+    opacity:0;
+    transition:opacity .18s ease;
+  }
+  .card:hover,.card:focus-visible{
+    transform:translateY(-1px);
+    border-color:var(--line-strong);
+    box-shadow:var(--shadow-hover);
+  }
+  .card:hover::before,.card:focus-visible::before{opacity:1}
+  .card:focus-visible{outline:3px solid var(--accent-ink);outline-offset:2px}
+  .card:active{transform:translateY(0)}
+
+  .no{
+    padding-top:2px;
+    font-family:var(--font-display);
+    font-size:1.6rem;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:.02em;
+    font-variant-numeric:tabular-nums;
+    color:var(--accent-ink);
+    opacity:.85;
+    transition:opacity .18s ease;
+  }
+  .card:hover .no,.card:focus-visible .no{opacity:1}
+
+  /* the official site is the one we want pressed first: solid deep blue, white type */
+  .card.primary{
+    background:var(--primary-bg);
+    border-color:var(--primary-bg);
+    color:var(--primary-ink);
+    box-shadow:var(--primary-glow);
+  }
+  .card.primary::before{display:none}
+  .card.primary:hover,.card.primary:focus-visible{
+    background:var(--primary-bg-hover);
+    border-color:var(--primary-bg-hover);
+    box-shadow:0 2px 6px rgba(15,23,42,.1),var(--primary-glow);
+  }
+  .card.primary:focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px}
+  .card.primary .no{color:rgba(255,255,255,.9);opacity:1}
+  .card.primary .name{color:var(--primary-ink)}
+  .card.primary .desc{color:var(--primary-ink-2);font-weight:600}
+  .card.primary .go{
+    background:#ffffff;
+    border-color:#ffffff;
+    color:var(--primary-bg-hover);
+  }
+  .card.primary:hover .go,.card.primary:focus-visible .go{
+    background:#ffffff;
+    border-color:#ffffff;
+    color:var(--primary-bg-hover);
+    transform:translateX(2px);
+  }
+
+  .txt{min-width:0}
+  .name{
+    display:block;
+    font-family:var(--font-display);
+    font-size:1.42rem;
+    font-weight:700;
+    line-height:1.05;
+    letter-spacing:.045em;
+    text-transform:uppercase;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  .desc{
+    display:block;
+    margin-top:8px;
+    font-size:.92rem;
+    font-weight:500;
+    line-height:1.45;
+    color:var(--muted);
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+
+  .go{
+    display:grid;
+    place-items:center;
+    flex:none;
+    width:28px;
+    height:28px;
+    margin-top:1px;
+    border:1.5px solid var(--line-strong);
+    border-radius:50%;
+    color:var(--accent-ink);
+    transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  }
+  .card:hover .go,.card:focus-visible .go{
+    background:var(--accent-strong);
+    border-color:var(--accent-strong);
+    color:#ffffff;
+    transform:translateX(2px);
+  }
+
+  /* ---------- info & support ---------- */
+
+  .support{margin:26px 0 0;min-width:0}
+
+  .support-head{
+    display:flex;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:4px 10px;
+    padding-bottom:10px;
+    border-bottom:2px solid var(--line);
+  }
+  .support-head h2{
+    margin:0;
+    font-family:var(--font-display);
+    font-size:.88rem;
+    font-weight:700;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--ink);
+  }
+  .support-head .sub{
+    font-size:.78rem;
+    font-weight:500;
+    line-height:1.4;
+    color:var(--muted);
+  }
+
+  .sgrid{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:8px;
+    margin-top:12px;
+    min-width:0;
+  }
+
+  .sbtn{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-width:0;
+    margin:0;
+    padding:11px 12px;
+    font:inherit;
+    color:var(--ink);
+    text-align:left;
+    text-decoration:none;
+    background:var(--surface);
+    border:1.5px solid var(--line);
+    border-radius:12px;
+    box-shadow:none;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease;
+  }
+  .sbtn:hover,.sbtn:focus-visible{
+    transform:translateY(-1px);
+    border-color:var(--line-strong);
+    box-shadow:var(--shadow-hover);
+  }
+  .sbtn:focus-visible{outline:3px solid var(--accent-ink);outline-offset:2px}
+  .sbtn:active{transform:translateY(0)}
+  .sbtn.copied{border-color:var(--accent-strong);background:var(--accent-soft)}
+
+  .sbtn .badge{
+    display:grid;
+    place-items:center;
+    flex:none;
+    width:29px;
+    height:29px;
+    border-radius:9px;
+    background:var(--chip);
+    box-shadow:inset 0 0 0 1px rgba(15,23,42,.07);
+  }
+  .sbtn .badge svg{width:16px;height:16px}
+  .badge.b-line{color:var(--brand-line)}
+  .badge.b-wa{color:var(--brand-wa)}
+  .badge.b-kakao{background:var(--brand-kakao-bg);color:var(--brand-kakao-ink);box-shadow:none}
+  .badge.b-wechat{color:var(--brand-wechat)}
+  .badge.b-ig{color:var(--brand-ig);background:var(--accent-soft)}
+
+  .sbtn .lbl{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:4px;
+    flex:1 1 auto;
+    min-width:0;
+  }
+  .sbtn .nm{
+    display:block;
+    max-width:100%;
+    font-family:var(--font-display);
+    font-size:1.04rem;
+    font-weight:700;
+    line-height:1.1;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--ink);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  /* the account name / ID is shown under the channel name, in full */
+  .sbtn .hd{
+    display:block;
+    max-width:100%;
+    font-size:.84rem;
+    font-weight:600;
+    line-height:1.25;
+    letter-spacing:.01em;
+    text-align:left;
+    color:var(--ink-2);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  /* the WeChat ID has to stay whole and selectable: the app screen has no clipboard object */
+  .sbtn .hd.sel{
+    overflow:visible;
+    text-overflow:clip;
+    color:var(--ink);
+    font-weight:700;
+    font-family:"JetBrains Mono",var(--font-ui);
+    font-size:.82rem;
+    letter-spacing:.02em;
+    -webkit-user-select:text;
+    user-select:text;
+  }
+  .sbtn .act{
+    flex:none;
+    display:grid;
+    place-items:center;
+    width:17px;
+    height:17px;
+    color:var(--accent-ink);
+    opacity:1;
+  }
+  .sbtn .act svg{width:15px;height:15px}
+  .sbtn:hover .act,.sbtn:focus-visible .act{color:var(--accent-strong)}
+
+  /* WeChat has no web link, so this row copies the ID instead */
+  .sbtn.wide{grid-column:1 / -1}
+
+  /* ---------- footer ---------- */
+
+  .foot{margin:22px 0 0;min-width:0}
+  .note{
+    margin:0;
+    padding:3px 0 3px 12px;
+    border-left:3px solid var(--accent-strong);
+    font-size:.9rem;
+    font-weight:500;
+    line-height:1.5;
+    color:var(--ink-2);
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  .addr{
+    margin:14px 0 0;
+    font-family:var(--font-display);
+    font-size:.78rem;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- toast ---------- */
+
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:calc(20px + env(safe-area-inset-bottom));
+    z-index:30;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    max-width:calc(100% - 32px);
+    margin:0;
+    padding:11px 16px;
+    border-radius:999px;
+    background:var(--ink);
+    color:var(--bg);
+    font-size:.86rem;
+    font-weight:700;
+    letter-spacing:.01em;
+    box-shadow:0 14px 32px -14px rgba(0,0,0,.55);
+    opacity:0;
+    transform:translate(-50%,14px);
+    pointer-events:none;
+    transition:opacity .2s ease,transform .2s ease;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  .toast svg{width:15px;height:15px;flex:none}
+
+  /* ---------- wide windows ---------- */
+
+  @media (min-width:900px){
+    .wrap{
+      max-width:1020px;
+      padding:56px 40px calc(56px + env(safe-area-inset-bottom));
+      display:grid;
+      grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+      grid-auto-rows:min-content;
+      column-gap:clamp(36px,5vw,72px);
+      row-gap:0;
+      align-items:start;
+    }
+    .head{grid-column:1;grid-row:1}
+    .langbar{grid-column:1;grid-row:2;margin-top:24px}
+    .links{grid-column:2;grid-row:1 / span 2;margin-top:0;gap:13px}
+    .support{grid-column:2;grid-row:3;margin-top:24px}
+    .foot{grid-column:2;grid-row:4;margin-top:18px}
+
+    h1 .l1{font-size:clamp(3rem,4.8vw,4rem)}
+    .intro{font-size:1.04rem}
+    .card{padding:18px 17px}
+    .desc{font-size:.94rem}
+    .sbtn{padding:11px 14px}
+    .sbtn .nm{font-size:1.08rem}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <div class="eyebrow">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="7" width="16" height="12.5" rx="2.6"/>
+        <path d="M9.5 7V5.4A1.4 1.4 0 0 1 10.9 4h2.2a1.4 1.4 0 0 1 1.4 1.4V7"/>
+        <path d="M12 10.6v5"/>
+      </svg>
+      <span>Seoul · Yongsan</span>
+      <span class="chip"><span class="led"></span>Open 24h</span>
+    </div>
+
+    <h1>
+      <span class="l1">Transit Lounge</span>
+      <span class="l2">Yongsan</span>
+    </h1>
+
+    <p class="handle">@yongsanlounge</p>
+
+    <div class="rule"></div>
+
+    <p class="intro" id="intro">Luggage · Shower · Rest · Free Seoul Station Pickup (Yongsan Stn. Exit 3, 5 min walk)</p>
+  </header>
+
+  <div class="langbar" role="group" aria-label="Language">
+    <div class="langscroll">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="zh" lang="zh" aria-pressed="false">中文</button>
+      <button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button>
+    </div>
+  </div>
+
+  <main class="links">
+
+    <a class="card primary" href="https://www.crashin-yongsan.com/lounge" rel="noopener">
+      <span class="no">01</span>
+      <span class="txt">
+        <span class="name">Official Website</span>
+        <span class="desc" data-i18n="web">Flexible Hours (1h / 2h / 4h+) · Overseas cards: tap More+ → Visa / Mastercard / UnionPay</span>
+      </span>
+      <span class="go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="https://creatrip.com/en/spot/15450" rel="noopener">
+      <span class="no">02</span>
+      <span class="txt">
+        <span class="name">Creatrip</span>
+        <span class="desc" data-i18n="creatrip">Advance &amp; Weekday Booking · Best Rates</span>
+      </span>
+      <span class="go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="https://www.klook.com/activity/222722-yongsan-refresh-lounge-shower-rest-luggage-storage-pass/" rel="noopener">
+      <span class="no">03</span>
+      <span class="txt">
+        <span class="name">Klook (Instant Confirmation)</span>
+        <span class="desc" data-i18n="klook">Same-Day &amp; Weekends · Apple Pay &amp; Overseas Cards</span>
+      </span>
+      <span class="go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+      </span>
+    </a>
+
+  </main>
+
+  <section class="support" aria-labelledby="support-title">
+    <div class="support-head">
+      <h2 id="support-title">Info &amp; Support</h2>
+      <span class="sub" data-i18n="supportSub">Chat with us — tap a channel</span>
+    </div>
+
+    <div class="sgrid">
+
+      <a class="sbtn" href="https://lin.ee/QZqBCuqW" rel="noopener">
+        <span class="badge b-line" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.3 6.5a2.5 2.5 0 0 1 2.5-2.5h10.4a2.5 2.5 0 0 1 2.5 2.5v6.4a2.5 2.5 0 0 1-2.5 2.5h-6.8l-4.1 2.9.7-2.9h-.2a2.5 2.5 0 0 1-2.5-2.5Z"/>
+            <path d="M9.6 7.6v3.9h2.6"/>
+          </svg>
+        </span>
+        <span class="lbl">
+          <span class="nm">LINE</span>
+          <span class="hd sel">@391fgmwc</span>
+        </span>
+        <span class="act" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+        </span>
+      </a>
+
+      <a class="sbtn" href="https://wa.me/821026025597" rel="noopener">
+        <span class="badge b-wa" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.4 11.7a8.3 8.3 0 0 1-12.3 7.3L3.6 20.4l1.4-4.4a8.3 8.3 0 1 1 15.4-4.3Z"/>
+            <path d="M9.3 8.7c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.5l-.4.5c-.2.2-.2.3-.1.5.4.7.9 1.2 1.6 1.7.2.1.4.1.5-.1l.5-.6c.1-.2.3-.2.5-.2l1.3.6c.2.1.3.3.3.4-.1.5-.3 1.2-.9 1.5"/>
+          </svg>
+        </span>
+        <span class="lbl">
+          <span class="nm">WhatsApp</span>
+          <span class="hd">+82 10-2602-5597</span>
+        </span>
+        <span class="act" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+        </span>
+      </a>
+
+      <a class="sbtn" href="https://pf.kakao.com/_pJDzX/chat" rel="noopener">
+        <span class="badge b-kakao" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4.1c-4.3 0-7.8 2.6-7.8 5.8 0 1.9 1.2 3.5 3 4.6l-.9 3 3.3-2.1c.8.1 1.6.2 2.4.2 4.3 0 7.8-2.6 7.8-5.7S16.3 4.1 12 4.1Z"/>
+            <circle cx="8.9" cy="9.6" r=".85" fill="currentColor" stroke="none"/>
+            <circle cx="12" cy="9.6" r=".85" fill="currentColor" stroke="none"/>
+            <circle cx="15.1" cy="9.6" r=".85" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="lbl">
+          <span class="nm">KakaoTalk</span>
+          <span class="hd">트랜짓라운지 용산</span>
+        </span>
+        <span class="act" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+        </span>
+      </a>
+
+      <a class="sbtn" href="https://www.instagram.com/yongsanlounge/" rel="noopener">
+        <span class="badge b-ig" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/>
+            <circle cx="12" cy="12" r="3.9"/>
+            <circle cx="16.9" cy="7.1" r="1.05" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="lbl">
+          <span class="nm">Instagram</span>
+          <span class="hd">@yongsanlounge</span>
+        </span>
+        <span class="act" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+        </span>
+      </a>
+
+      <div class="sbtn wide" id="wechat" role="button" tabindex="0" aria-label="WeChat ID crashinyongsan — tap to copy">
+        <span class="badge b-wechat" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9.7 4.1c3.6 0 6.5 2.1 6.5 4.8 0 2.6-2.9 4.8-6.5 4.8-.6 0-1.2-.1-1.7-.2L4.8 15l.8-2.6C4.2 11.5 3.2 10.3 3.2 8.9c0-2.7 2.9-4.8 6.5-4.8Z"/>
+            <path d="M14.9 9.6c3.2 0 5.9 1.9 5.9 4.3 0 1.2-.8 2.3-2 3.1l.6 2.2-2.4-1.2c-.6.1-1.3.2-1.9.2-3.2 0-5.9-1.9-5.9-4.3 0-.3 0-.6.1-.9"/>
+            <circle cx="7.6" cy="7.9" r=".8" fill="currentColor" stroke="none"/>
+            <circle cx="11.5" cy="7.9" r=".8" fill="currentColor" stroke="none"/>
+            <circle cx="13" cy="12.7" r=".75" fill="currentColor" stroke="none"/>
+            <circle cx="16.6" cy="12.7" r=".75" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="lbl">
+          <span class="nm">WeChat</span>
+          <span class="hd sel">crashinyongsan</span>
+        </span>
+        <span class="act" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="11" height="11" rx="2.2"/>
+            <path d="M15 5.6A2.6 2.6 0 0 0 12.4 3H6.2A2.6 2.6 0 0 0 3.6 5.6v6.2A2.6 2.6 0 0 0 6.2 14"/>
+          </svg>
+        </span>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="note" data-i18n="note">4+ hour pass includes free Seoul Station pickup &amp; drop-off</p>
+    <p class="addr">6F, 154 Saechang-ro, Yongsan-gu, Seoul</p>
+  </footer>
+
+</div>
+
+<p class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 9.6 17 19 7.5"/></svg>
+  <span id="toast-text">Copied: crashinyongsan</span>
+</p>
+
+<script>
+  (function(){
+    var COPY = {
+      en: {
+        intro: "Luggage · Shower · Rest · Free Seoul Station Pickup (Yongsan Stn. Exit 3, 5 min walk)",
+        web: "Flexible Hours (1h / 2h / 4h+) · Overseas cards: tap More+ → Visa / Mastercard / UnionPay",
+        creatrip: "Advance & Weekday Booking · Best Rates",
+        klook: "Same-Day & Weekends · Apple Pay & Overseas Cards",
+        note: "4+ hour pass includes free Seoul Station pickup & drop-off",
+        supportSub: "Chat with us — tap a channel",
+        copied: "Copied: crashinyongsan",
+        copyFail: "Press & hold the ID to copy"
+      },
+      ja: {
+        intro: "荷物預かり・シャワー・休憩 · ソウル駅からの無料送迎 (龍山駅3番出口から徒歩5分)",
+        web: "時間制 (1時間 / 2時間 / 4時間以上) · 海外カードは More+ をタップ → Visa / Mastercard / UnionPay",
+        creatrip: "事前予約・平日の料金が最もお得",
+        klook: "当日・週末にも対応 · Apple Pay・海外カード可",
+        note: "4時間以上の利用券にはソウル駅の無料送迎 (往復) が含まれます",
+        supportSub: "お問い合わせ — タップでチャット",
+        copied: "コピーしました: crashinyongsan",
+        copyFail: "IDを長押しでコピー"
+      },
+      zh: {
+        intro: "行李寄存・淋浴・休息 · 首尔站免费接送 (龙山站3号出口步行5分钟)",
+        web: "弹性时长 (1小时 / 2小时 / 4小时以上) · 海外卡请点 More+ → Visa / Mastercard / UnionPay",
+        creatrip: "提前预约 · 平日最划算",
+        klook: "适合当天与周末 · 支持 Apple Pay 与海外卡",
+        note: "4小时以上套餐含首尔站免费接送 (往返)",
+        supportSub: "联系我们 — 点击即可聊天",
+        copied: "已复制: crashinyongsan",
+        copyFail: "长按 ID 即可复制"
+      },
+      ko: {
+        intro: "짐 보관 · 샤워 · 휴식 · 서울역 무료 픽업 (용산역 3번 출구 도보 5분)",
+        web: "시간제 (1시간 / 2시간 / 4시간 이상) · 해외 카드는 More+ 누르면 Visa / Mastercard / UnionPay",
+        creatrip: "사전 예약 · 평일 요금이 가장 저렴해요",
+        klook: "당일·주말에도 좋아요 · Apple Pay·해외 카드 결제",
+        note: "4시간 이상 이용권은 서울역 무료 픽업·드롭오프 포함",
+        supportSub: "문의 채널 — 누르면 바로 연결",
+        copied: "복사했어요: crashinyongsan",
+        copyFail: "ID를 길게 눌러 복사하세요"
+      }
+    };
+
+    var root = document.documentElement;
+    var introEl = document.getElementById('intro');
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.langscroll button'));
+    var fields = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+    var toast = document.getElementById('toast');
+    var toastText = document.getElementById('toast-text');
+    var wechat = document.getElementById('wechat');
+    var toastTimer = null;
+    var current = 'en';
+
+    function setIntro(text){
+      var cut = text.indexOf('(');
+      introEl.textContent = '';
+      if (cut === -1){
+        introEl.appendChild(document.createTextNode(text));
+        return;
+      }
+      introEl.appendChild(document.createTextNode(text.slice(0, cut).replace(/[\s·]+$/, '')));
+      var sub = document.createElement('span');
+      sub.className = 'intro-sub';
+      sub.textContent = text.slice(cut);
+      introEl.appendChild(sub);
+    }
+
+    function apply(lang){
+      var copy = COPY[lang] || COPY.en;
+      current = lang;
+      setIntro(copy.intro);
+      for (var i = 0; i < fields.length; i++){
+        var key = fields[i].getAttribute('data-i18n');
+        if (copy[key]) fields[i].textContent = copy[key];
+      }
+      for (var j = 0; j < tabs.length; j++){
+        var on = tabs[j].getAttribute('data-lang') === lang;
+        tabs[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      root.lang = lang;
+    }
+
+    var saved = null;
+    try { saved = sessionStorage.getItem('tl-lang'); } catch (e) {}
+    apply(saved && COPY[saved] ? saved : 'en');
+
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){
+        var lang = tab.getAttribute('data-lang');
+        apply(lang);
+        try { sessionStorage.setItem('tl-lang', lang); } catch (e) {}
+      });
+    });
+
+    function showToast(message){
+      toastText.textContent = message;
+      toast.classList.add('on');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2600);
+    }
+
+    function legacyCopy(text){
+      var area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.top = '0';
+      area.style.left = '0';
+      area.style.width = '1px';
+      area.style.height = '1px';
+      area.style.padding = '0';
+      area.style.border = '0';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.focus();
+      area.select();
+      try { area.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      return ok;
+    }
+
+    function copyWechat(){
+      var id = 'crashinyongsan';
+      var copy = COPY[current] || COPY.en;
+      var ok = legacyCopy(id);
+      showToast(ok ? copy.copied : copy.copyFail);
+      if (ok){
+        wechat.classList.add('copied');
+        setTimeout(function(){ wechat.classList.remove('copied'); }, 1200);
+      }
+    }
+
+    if (wechat){
+      wechat.addEventListener('click', function(e){
+        e.preventDefault();
+        copyWechat();
+      });
+      wechat.addEventListener('keydown', function(e){
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar'){
+          e.preventDefault();
+          copyWechat();
+        }
+      });
+    }
+  })();
+</script>
+</body>
+</html>
