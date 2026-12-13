@@ -671,6 +671,17 @@
       </span>
     </a>
 
+    <a class="card" id="tripcom" href="https://www.trip.com/things-to-do/detail/110808587/" rel="noopener">
+      <span class="no">04</span>
+      <span class="txt">
+        <span class="name">Trip.com / 携程 (Ctrip)</span>
+        <span class="desc" data-i18n="tripcom">Instant Booking · Alipay · WeChat Pay · Overseas Cards</span>
+      </span>
+      <span class="go" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+      </span>
+    </a>
+
   </main>
 
   <section class="support" aria-labelledby="support-title">
@@ -794,6 +805,7 @@
         web: "Flexible Hours (1h / 2h / 4h+) · Overseas cards: tap More+ → Visa / Mastercard / UnionPay",
         creatrip: "Advance & Weekday Booking · Best Rates",
         klook: "Same-Day & Weekends · Apple Pay & Overseas Cards",
+        tripcom: "Instant Booking · Alipay · WeChat Pay · Overseas Cards",
         note: "4+ hour pass includes free Seoul Station pickup & drop-off",
         supportSub: "Chat with us — tap a channel",
         copied: "Copied: crashinyongsan",
@@ -804,6 +816,7 @@
         web: "時間制 (1時間 / 2時間 / 4時間以上) · 海外カードは More+ をタップ → Visa / Mastercard / UnionPay",
         creatrip: "事前予約・平日の料金が最もお得",
         klook: "当日・週末にも対応 · Apple Pay・海外カード可",
+        tripcom: "即時予約 · Alipay・WeChat Pay・海外カード可",
         note: "4時間以上の利用券にはソウル駅の無料送迎 (往復) が含まれます",
         supportSub: "お問い合わせ — タップでチャット",
         copied: "コピーしました: crashinyongsan",
@@ -814,6 +827,7 @@
         web: "弹性时长 (1小时 / 2小时 / 4小时以上) · 海外卡请点 More+ → Visa / Mastercard / UnionPay",
         creatrip: "提前预约 · 平日最划算",
         klook: "适合当天与周末 · 支持 Apple Pay 与海外卡",
+        tripcom: "即时预约 · 支付宝·微信支付·全球卡",
         note: "4小时以上套餐含首尔站免费接送 (往返)",
         supportSub: "联系我们 — 点击即可聊天",
         copied: "已复制: crashinyongsan",
@@ -824,6 +838,7 @@
         web: "시간제 (1시간 / 2시간 / 4시간 이상) · 해외 카드는 More+ 누르면 Visa / Mastercard / UnionPay",
         creatrip: "사전 예약 · 평일 요금이 가장 저렴해요",
         klook: "당일·주말에도 좋아요 · Apple Pay·해외 카드 결제",
+        tripcom: "즉시 예약 · 알리페이·위챗페이·해외 카드 결제",
         note: "4시간 이상 이용권은 서울역 무료 픽업·드롭오프 포함",
         supportSub: "문의 채널 — 누르면 바로 연결",
         copied: "복사했어요: crashinyongsan",
@@ -838,6 +853,9 @@
     var toast = document.getElementById('toast');
     var toastText = document.getElementById('toast-text');
     var wechat = document.getElementById('wechat');
+    var tripcom = document.getElementById('tripcom');
+    var TRIPCOM_HREF = "https://www.trip.com/things-to-do/detail/110808587/";
+    var CTRIP_HREF = "https://huodong.ctrip.com/things-to-do/detail/110808587";
     var toastTimer = null;
     var current = 'en';
 
@@ -867,6 +885,7 @@
         var on = tabs[j].getAttribute('data-lang') === lang;
         tabs[j].setAttribute('aria-pressed', on ? 'true' : 'false');
       }
+      if (tripcom) tripcom.setAttribute('href', lang === 'zh' ? CTRIP_HREF : TRIPCOM_HREF);
       root.lang = lang;
     }
 
