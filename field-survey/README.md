@@ -28,7 +28,9 @@ Every submission posts `entry.<id>` fields to the `formResponse` endpoint with
 - `assets/lounge-poster.jpg` — poster frame extracted at 0.5s of the concept video (airport arrival scene + opening question badge).
 - The `#video` section shows the player plus a neutral 3-step concept guide (EN / 繁體中文 / 简体中文 / 日本語)
   that switches with the language tabs, written for survey participants rather than as a sales pitch. Hero buttons jump to `#video` and `#survey`.
-- Video/poster URLs use the cache-busting query `?v=russell2`.
+- Page order: hero → concept video → `#survey` (Q1–Q9) → `#reference` (Our Space + Price Guide) → footer.
+  No prices appear above the survey; the price guide sits below the survey as bottom reference so answers are not price-biased.
+- Video/poster URLs use the cache-busting query `?v=russell2`; CSS/JS use `?v=noprice1`.
 
 ## Live URL
 

@@ -295,7 +295,7 @@ svg { display: block; width: 100%; height: 100%; }
 .step-title { margin: 2px 0 0; font-size: 14.5px; line-height: 1.35; font-weight: 800; color: var(--ink); }
 .step-desc { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .video-note { margin: 10px 0 0; font-size: 11.5px; line-height: 1.45; color: #7c8798; text-align: center; }
-#video, #survey { scroll-margin-top: 64px; }
+#video, #survey, #reference { scroll-margin-top: 64px; }
 
 /* ---------- Space ---------- */
 .amenities { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
@@ -371,6 +371,20 @@ svg { display: block; width: 100%; height: 100%; }
   padding: 4px 10px;
   border-radius: 999px;
   box-shadow: 0 6px 14px -8px rgba(154, 91, 6, .7);
+}
+
+/* ---------- Reference (below survey) ---------- */
+.ref-section {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1.5px dashed var(--line-strong);
+}
+.ref-title {
+  margin: 0 4px 16px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  color: var(--muted);
 }
 
 /* ---------- Survey head ---------- */

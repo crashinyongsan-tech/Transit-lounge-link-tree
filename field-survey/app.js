@@ -56,10 +56,11 @@
       videoSummary: 'Imagine a private recliner & shower lounge near Seoul Station — free pickup at Seoul Station Exit 15, a curtained single recliner, shower & powder room, and hotel luggage delivery.',
       videoSteps: [
         { title: 'Arrived early, with hours before check-in', desc: 'A concept for travelers who land at dawn or on a late-night flight and have hours to wait before hotel check-in.' },
-        { title: 'Curtained recliner, shower & powder room', desc: 'Single recliners separated by curtains, a shared shower room, a powder room and luggage storage. Passes range from 1 hour to overnight.' },
+        { title: 'Curtained recliner, shower & powder room', desc: 'Single recliners separated by curtains, a shared shower room, a powder room and luggage storage.' },
         { title: 'Free pickup & hotel luggage delivery (4hr+)', desc: 'With a 4-hour or longer pass: free pickup at Seoul Station Exit 15 (06:00–10:00) and free luggage delivery to hotels in Myeongdong · Hongdae · Itaewon · Sinchon.' }
       ],
       videoNote: 'This concept guide follows the language you selected above · Video on-screen text: English',
+      refTitle: 'Reference · Current Space & Rates',
       spaceTitle: 'Our Space',
       amenities: [
         'Private single recliner sleep area, separated by curtains for privacy',
@@ -119,10 +120,11 @@
       videoSummary: '想像首爾站附近有一間私人躺椅＆淋浴貴賓室——首爾站 15 號出口免費接送、簾幕單人躺椅、淋浴＆化妝間，以及酒店行李配送。',
       videoSteps: [
         { title: '提早抵達，距離入住還有很多時間', desc: '針對清晨或深夜班機抵達、距離飯店入住還有一段時間的旅客所設計的空間概念。' },
-        { title: '簾幕單人躺椅、淋浴＆化妝間', desc: '以簾幕隔開的單人躺椅、共用淋浴間、化妝間與行李寄放，方案從 1 小時到過夜都有。' },
+        { title: '簾幕單人躺椅、淋浴＆化妝間', desc: '以簾幕隔開的單人躺椅、共用淋浴間、化妝間與行李寄放。' },
         { title: '免費接送＆酒店行李配送（4 小時以上方案）', desc: '4 小時以上方案：06:00–10:00 首爾站 15 號出口免費接送，以及明洞 · 弘大 · 梨泰院 · 新村酒店免費行李配送。' }
       ],
       videoNote: '此概念說明會依上方選擇的語言自動切換 · 影片畫面文字：英文',
+      refTitle: '參考資訊 · 空間與現行價目',
       spaceTitle: '空間設施',
       amenities: [
         '以簾幕隔開的 1 人專屬躺椅睡眠區，保有私人空間',
@@ -182,10 +184,11 @@
       videoSummary: '想象首尔站附近有一间私人躺椅＆淋浴休息室——首尔站 15 号出口免费接送、帘子隔开的单人躺椅、淋浴＆化妆间，以及酒店行李配送。',
       videoSteps: [
         { title: '提早抵达，离入住还有很久', desc: '针对清晨或深夜航班抵达、离酒店入住还有一段时间的旅客所设计的空间概念。' },
-        { title: '帘子隔开的单人躺椅、淋浴＆化妆间', desc: '用帘子隔开的单人躺椅、共用淋浴间、化妆间和行李寄存，套餐从 1 小时到过夜都有。' },
+        { title: '帘子隔开的单人躺椅、淋浴＆化妆间', desc: '用帘子隔开的单人躺椅、共用淋浴间、化妆间和行李寄存。' },
         { title: '免费接送＆酒店行李配送（4 小时以上套餐）', desc: '4 小时以上套餐：06:00–10:00 首尔站 15 号出口免费接送，以及明洞 · 弘大 · 梨泰院 · 新村酒店免费行李配送。' }
       ],
       videoNote: '此概念说明会随上方选择的语言自动切换 · 视频画面文字：英文',
+      refTitle: '参考信息 · 空间与现行价格',
       spaceTitle: '空间设施',
       amenities: [
         '用帘子隔开的 1 人独立躺椅睡眠区，保护您的隐私',
@@ -245,10 +248,11 @@
       videoSummary: 'ソウル駅近くのプライベートリクライナー＆シャワーラウンジのイメージ——ソウル駅15番出口で無料送迎、カーテン付き一人用リクライナー、シャワー＆パウダールーム、ホテルへの荷物配送。',
       videoSteps: [
         { title: '早朝・深夜の到着で、チェックインまで時間があるとき', desc: '早朝や深夜のフライトで到着し、ホテルのチェックインまで時間がある旅行者のための空間コンセプトです。' },
-        { title: 'カーテン付きリクライナー・シャワー＆パウダールーム', desc: 'カーテンで仕切られた一人用リクライナー、共用シャワールーム、パウダールーム、荷物預かりがあり、1時間から宿泊までのパスがあります。' },
+        { title: 'カーテン付きリクライナー・シャワー＆パウダールーム', desc: 'カーテンで仕切られた一人用リクライナー、共用シャワールーム、パウダールーム、荷物預かりがあります。' },
         { title: '無料送迎＆ホテルへの荷物配送（4時間以上のパス）', desc: '4時間以上のパス：06:00–10:00 ソウル駅15番出口での無料送迎、明洞・弘大・梨泰院・新村のホテルへの無料荷物配送。' }
       ],
       videoNote: 'このコンセプト説明は上の言語選択に合わせて切り替わります · 動画の画面テキスト：英語',
+      refTitle: '参考情報 · 施設と現行料金',
       spaceTitle: '施設・空間',
       amenities: [
         'カーテンで仕切られたお一人様専用リクライナー睡眠エリア',
@@ -508,13 +512,21 @@
     return '<footer class="footer"><p>' + esc(T.footer) + '</p></footer>';
   }
 
+  function referenceHTML() {
+    var T = t();
+    return ''
+      + '<section class="ref-section" id="reference" aria-labelledby="ref-title">'
+      + '  <h2 class="ref-title" id="ref-title">' + esc(T.refTitle) + '</h2>'
+      + spaceHTML()
+      + priceHTML()
+      + '</section>';
+  }
+
   function surveyHTML() {
     var T = t();
     return ''
       + heroHTML()
       + videoHTML()
-      + spaceHTML()
-      + priceHTML()
       + '<section class="survey-head" id="survey">'
       + '  <div class="survey-title-row"><h2 class="sec-title" id="survey-title">' + esc(T.surveyTitle) + '</h2>'
       + '  <span class="time-chip">' + ICONS.clock + '<span>' + esc(T.timeChip) + '</span></span></div>'
@@ -531,6 +543,7 @@
       + '  <p class="form-error" id="form-error" role="alert" hidden></p>'
       + '  <button type="submit" class="submit-btn" id="submit-btn">' + esc(T.submit) + '</button>'
       + '</form>'
+      + referenceHTML()
       + footerHTML();
   }
 
