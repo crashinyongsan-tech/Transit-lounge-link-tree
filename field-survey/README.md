@@ -23,11 +23,12 @@ Every submission posts `entry.<id>` fields to the `formResponse` endpoint with
 
 ## Video assets
 
-- `assets/lounge-tour.mp4` — 25-second highlight tour cut from creator Russell Joy's (@tasicjoi) Transit Lounge reel (720×1280, H.264 + AAC, faststart, ~4.7 MB, English burned-in captions):
-  Crashin Yongsan Transit Lounge 6F → lounge / coffee / shower / work space → free Seoul Station pickup & hotel luggage drop-off → free storage → recliner, shower & powder room.
-- `assets/lounge-poster.jpg` — poster frame extracted from the first frame of the highlight video.
-- The `#video` section shows the player plus a 3-step lounge guide (EN / 繁體中文 / 简体中文 / 日本語)
-  that switches with the language tabs. Hero buttons jump to `#video` and `#survey`.
+- `assets/lounge-tour.mp4` — 26.5-second concept video for the visitor survey, cut from creator Russell Joy's (@tasicjoi) Transit Lounge reel (720×1280, H.264 + AAC, faststart, ~4.7 MB, English burned-in captions + overlaid English text badges):
+  0:00–0:04 early-arrival question ("Arrived in Seoul at 4:30 AM?" / "Hours left before hotel check-in?") from the reel's airport, luggage and night-city opening → "Imagine this →" over the 6F sign → lounge / coffee / shower / work space → free pickup at Seoul Station Exit 15 → free luggage storage → curtained single recliner → shower & powder room → hotel luggage delivery → closing concept line ("Imagine a private recliner & shower lounge near Seoul Station").
+- `assets/lounge-poster.jpg` — poster frame extracted at 0.5s of the concept video (airport arrival scene + opening question badge).
+- The `#video` section shows the player plus a neutral 3-step concept guide (EN / 繁體中文 / 简体中文 / 日本語)
+  that switches with the language tabs, written for survey participants rather than as a sales pitch. Hero buttons jump to `#video` and `#survey`.
+- Video/poster URLs use the cache-busting query `?v=russell2`.
 
 ## Live URL
 

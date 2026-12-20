@@ -50,16 +50,16 @@
       tagline: 'Shower, rest and recharge between flights — in the heart of Yongsan, Seoul.',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 Free Pickup at Seoul Station Exit 15',
-      heroVideo: 'Watch 25s Video',
+      heroVideo: 'Watch 27s Video',
       heroSurvey: 'Start 1-Min Survey',
-      videoTitle: '25-Second Lounge Tour',
-      videoSummary: 'Airport → Free Seoul Station Exit 15 pickup → Curtained recliner & shower → Free hotel luggage delivery',
+      videoTitle: 'Concept Video · Arrived Before Hotel Check-in?',
+      videoSummary: 'Imagine a private recliner & shower lounge near Seoul Station — free pickup at Seoul Station Exit 15, a curtained single recliner, shower & powder room, and hotel luggage delivery.',
       videoSteps: [
-        { title: 'Book online or pay on site', desc: 'Reserve online at linktr.ee/transitlounge, or just walk in and pay at the lounge.' },
-        { title: 'Free pickup & lounge rest', desc: '06:00–10:00 free pickup at Seoul Station Exit 15 (4hr+ pass) · curtained single recliner, shared shower room & powder room.' },
-        { title: 'Free hotel luggage delivery', desc: 'We deliver your luggage to hotels in Myeongdong · Hongdae · Itaewon · Sinchon (4hr+ pass).' }
+        { title: 'Arrived early, with hours before check-in', desc: 'A concept for travelers who land at dawn or on a late-night flight and have hours to wait before hotel check-in.' },
+        { title: 'Curtained recliner, shower & powder room', desc: 'Single recliners separated by curtains, a shared shower room, a powder room and luggage storage. Passes range from 1 hour to overnight.' },
+        { title: 'Free pickup & hotel luggage delivery (4hr+)', desc: 'With a 4-hour or longer pass: free pickup at Seoul Station Exit 15 (06:00–10:00) and free luggage delivery to hotels in Myeongdong · Hongdae · Itaewon · Sinchon.' }
       ],
-      videoNote: 'This guide follows the language you selected above · Video subtitles: English',
+      videoNote: 'This concept guide follows the language you selected above · Video on-screen text: English',
       spaceTitle: 'Our Space',
       amenities: [
         'Private single recliner sleep area, separated by curtains for privacy',
@@ -113,16 +113,16 @@
       tagline: '轉機、候機之間，在首爾龍山好好淋浴、休息、充電。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 首爾站 15 號出口免費接送',
-      heroVideo: '觀看 25 秒影片',
+      heroVideo: '觀看 27 秒影片',
       heroSurvey: '開始 1 分鐘問卷',
-      videoTitle: '25 秒快速導覽',
-      videoSummary: '機場出發 → 首爾站 15 號出口免費接送 → 簾幕單人躺椅＆淋浴 → 酒店免費行李配送',
+      videoTitle: '概念影片 · 在飯店入住前抵達首爾？',
+      videoSummary: '想像首爾站附近有一間私人躺椅＆淋浴貴賓室——首爾站 15 號出口免費接送、簾幕單人躺椅、淋浴＆化妝間，以及酒店行李配送。',
       videoSteps: [
-        { title: '線上預約 / 現場付款', desc: '在 linktr.ee/transitlounge 線上預約，或直接到現場付款即可。' },
-        { title: '免費接送 & 貴賓室休息', desc: '06:00–10:00 首爾站 15 號出口免費接送（4 小時以上方案）· 簾幕隔開的單人躺椅、共用淋浴間＆化妝間。' },
-        { title: '酒店免費行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小時以上方案）。' }
+        { title: '提早抵達，距離入住還有很多時間', desc: '針對清晨或深夜班機抵達、距離飯店入住還有一段時間的旅客所設計的空間概念。' },
+        { title: '簾幕單人躺椅、淋浴＆化妝間', desc: '以簾幕隔開的單人躺椅、共用淋浴間、化妝間與行李寄放，方案從 1 小時到過夜都有。' },
+        { title: '免費接送＆酒店行李配送（4 小時以上方案）', desc: '4 小時以上方案：06:00–10:00 首爾站 15 號出口免費接送，以及明洞 · 弘大 · 梨泰院 · 新村酒店免費行李配送。' }
       ],
-      videoNote: '此導覽會依上方選擇的語言自動切換 · 影片字幕：英文',
+      videoNote: '此概念說明會依上方選擇的語言自動切換 · 影片畫面文字：英文',
       spaceTitle: '空間設施',
       amenities: [
         '以簾幕隔開的 1 人專屬躺椅睡眠區，保有私人空間',
@@ -176,16 +176,16 @@
       tagline: '转机、候机之间，在首尔龙山洗个热水澡、休息充电。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 首尔站 15 号出口免费接送',
-      heroVideo: '观看 25 秒视频',
+      heroVideo: '观看 27 秒视频',
       heroSurvey: '开始 1 分钟问卷',
-      videoTitle: '25 秒快速导览',
-      videoSummary: '机场出发 → 首尔站 15 号出口免费接送 → 帘子隔开的单人躺椅＆淋浴 → 酒店免费行李配送',
+      videoTitle: '概念视频 · 在酒店入住前抵达首尔？',
+      videoSummary: '想象首尔站附近有一间私人躺椅＆淋浴休息室——首尔站 15 号出口免费接送、帘子隔开的单人躺椅、淋浴＆化妆间，以及酒店行李配送。',
       videoSteps: [
-        { title: '线上预约 / 现场支付', desc: '在 linktr.ee/transitlounge 线上预约，或直接到现场支付。' },
-        { title: '免费接送 & 休息室休息', desc: '06:00–10:00 首尔站 15 号出口免费接送（4 小时以上套餐）· 帘子隔开的单人躺椅、共用淋浴间＆化妆间。' },
-        { title: '酒店免费行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小时以上套餐）。' }
+        { title: '提早抵达，离入住还有很久', desc: '针对清晨或深夜航班抵达、离酒店入住还有一段时间的旅客所设计的空间概念。' },
+        { title: '帘子隔开的单人躺椅、淋浴＆化妆间', desc: '用帘子隔开的单人躺椅、共用淋浴间、化妆间和行李寄存，套餐从 1 小时到过夜都有。' },
+        { title: '免费接送＆酒店行李配送（4 小时以上套餐）', desc: '4 小时以上套餐：06:00–10:00 首尔站 15 号出口免费接送，以及明洞 · 弘大 · 梨泰院 · 新村酒店免费行李配送。' }
       ],
-      videoNote: '此导览会随上方选择的语言自动切换 · 视频字幕：英文',
+      videoNote: '此概念说明会随上方选择的语言自动切换 · 视频画面文字：英文',
       spaceTitle: '空间设施',
       amenities: [
         '用帘子隔开的 1 人独立躺椅睡眠区，保护您的隐私',
@@ -239,16 +239,16 @@
       tagline: 'フライトの合間に、ソウル・龍山でシャワーと休息を。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 ソウル駅 15 番出口で無料送迎',
-      heroVideo: '25秒動画を見る',
+      heroVideo: '27秒動画を見る',
       heroSurvey: '1分アンケートを始める',
-      videoTitle: '25秒ラウンジツアー',
-      videoSummary: '空港から → ソウル駅15番出口で無料送迎 → カーテン付きリクライナー＆シャワー → ホテルへ無料荷物配送',
+      videoTitle: 'コンセプト動画 · ホテルのチェックイン前にソウル到着？',
+      videoSummary: 'ソウル駅近くのプライベートリクライナー＆シャワーラウンジのイメージ——ソウル駅15番出口で無料送迎、カーテン付き一人用リクライナー、シャワー＆パウダールーム、ホテルへの荷物配送。',
       videoSteps: [
-        { title: 'オンライン予約／現地払い', desc: 'linktr.ee/transitlounge でオンライン予約、または現地でお支払いいただけます。' },
-        { title: '無料送迎 & ラウンジで休憩', desc: '06:00–10:00 ソウル駅15番出口で無料送迎（4時間以上のパス）· カーテンで仕切られた一人用リクライナー、共用シャワールーム＆パウダールーム。' },
-        { title: 'ホテルへ無料荷物配送', desc: '明洞・弘大・梨泰院・新村のホテルまで荷物を無料配送（4時間以上のパス）。' }
+        { title: '早朝・深夜の到着で、チェックインまで時間があるとき', desc: '早朝や深夜のフライトで到着し、ホテルのチェックインまで時間がある旅行者のための空間コンセプトです。' },
+        { title: 'カーテン付きリクライナー・シャワー＆パウダールーム', desc: 'カーテンで仕切られた一人用リクライナー、共用シャワールーム、パウダールーム、荷物預かりがあり、1時間から宿泊までのパスがあります。' },
+        { title: '無料送迎＆ホテルへの荷物配送（4時間以上のパス）', desc: '4時間以上のパス：06:00–10:00 ソウル駅15番出口での無料送迎、明洞・弘大・梨泰院・新村のホテルへの無料荷物配送。' }
       ],
-      videoNote: 'このガイドは上の言語選択に合わせて切り替わります · 動画字幕：英語',
+      videoNote: 'このコンセプト説明は上の言語選択に合わせて切り替わります · 動画の画面テキスト：英語',
       spaceTitle: '施設・空間',
       amenities: [
         'カーテンで仕切られたお一人様専用リクライナー睡眠エリア',
@@ -375,11 +375,11 @@
       + '<section class="video-card card" id="video" aria-labelledby="video-title">'
       + '  <div class="video-head">'
       + '    <h2 class="sec-title" id="video-title">' + esc(T.videoTitle) + '</h2>'
-      + '    <span class="video-chip">' + ICONS.play + '<span>25s</span></span>'
+      + '    <span class="video-chip">' + ICONS.play + '<span>27s</span></span>'
       + '  </div>'
       + '  <div class="video-frame">'
-      + '    <video class="lounge-video" controls playsinline preload="metadata" poster="assets/lounge-poster.jpg?v=russell" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
-      + '      <source src="assets/lounge-tour.mp4?v=russell" type="video/mp4">'
+      + '    <video class="lounge-video" controls playsinline preload="metadata" poster="assets/lounge-poster.jpg?v=russell2" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
+      + '      <source src="assets/lounge-tour.mp4?v=russell2" type="video/mp4">'
       + '    </video>'
       + '  </div>'
       + '  <p class="video-summary">' + esc(T.videoSummary) + '</p>'
