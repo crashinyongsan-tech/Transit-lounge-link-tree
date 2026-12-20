@@ -561,7 +561,7 @@
     if (err) err.hidden = true;
 
     var fd = buildFormData();
-    fetch(FORM_RESPONSE_URL, { method: 'POST', mode: 'no-cors', body: fd })
+    fetch(FORM_RESPONSE_URL, { method: 'POST', mode: 'no-cors', credentials: 'include', body: fd })
       .then(function () {
         state.submitting = false;
         state.submitted = true;
