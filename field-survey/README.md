@@ -23,9 +23,9 @@ Every submission posts `entry.<id>` fields to the `formResponse` endpoint with
 
 ## Video assets
 
-- `assets/lounge-tour.mp4` — 25-second highlight tour (720×1280, H.264 + AAC, faststart, ~4.9 MB):
-  Incheon arrival → Seoul Station Exit 15 free pickup → lounge recliner / powder room → hotel luggage delivery.
-- `assets/lounge-poster.jpg` — poster frame extracted from the highlight video.
+- `assets/lounge-tour.mp4` — 25-second highlight tour cut from creator Russell Joy's (@tasicjoi) Transit Lounge reel (720×1280, H.264 + AAC, faststart, ~4.7 MB, English burned-in captions):
+  Crashin Yongsan Transit Lounge 6F → lounge / coffee / shower / work space → free Seoul Station pickup & hotel luggage drop-off → free storage → recliner, shower & powder room.
+- `assets/lounge-poster.jpg` — poster frame extracted from the first frame of the highlight video.
 - The `#video` section shows the player plus a 3-step lounge guide (EN / 繁體中文 / 简体中文 / 日本語)
   that switches with the language tabs. Hero buttons jump to `#video` and `#survey`.
 

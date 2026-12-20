@@ -59,7 +59,7 @@
         { title: 'Free pickup & lounge rest', desc: '06:00–10:00 free pickup at Seoul Station Exit 15 (4hr+ pass) · curtained single recliner, shared shower room & powder room.' },
         { title: 'Free hotel luggage delivery', desc: 'We deliver your luggage to hotels in Myeongdong · Hongdae · Itaewon · Sinchon (4hr+ pass).' }
       ],
-      videoNote: 'This guide follows the language you selected above · Video subtitles: Chinese',
+      videoNote: 'This guide follows the language you selected above · Video subtitles: English',
       spaceTitle: 'Our Space',
       amenities: [
         'Private single recliner sleep area, separated by curtains for privacy',
@@ -122,7 +122,7 @@
         { title: '免費接送 & 貴賓室休息', desc: '06:00–10:00 首爾站 15 號出口免費接送（4 小時以上方案）· 簾幕隔開的單人躺椅、共用淋浴間＆化妝間。' },
         { title: '酒店免費行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小時以上方案）。' }
       ],
-      videoNote: '此導覽會依上方選擇的語言自動切換 · 影片字幕：中文',
+      videoNote: '此導覽會依上方選擇的語言自動切換 · 影片字幕：英文',
       spaceTitle: '空間設施',
       amenities: [
         '以簾幕隔開的 1 人專屬躺椅睡眠區，保有私人空間',
@@ -185,7 +185,7 @@
         { title: '免费接送 & 休息室休息', desc: '06:00–10:00 首尔站 15 号出口免费接送（4 小时以上套餐）· 帘子隔开的单人躺椅、共用淋浴间＆化妆间。' },
         { title: '酒店免费行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小时以上套餐）。' }
       ],
-      videoNote: '此导览会随上方选择的语言自动切换 · 视频字幕：中文',
+      videoNote: '此导览会随上方选择的语言自动切换 · 视频字幕：英文',
       spaceTitle: '空间设施',
       amenities: [
         '用帘子隔开的 1 人独立躺椅睡眠区，保护您的隐私',
@@ -248,7 +248,7 @@
         { title: '無料送迎 & ラウンジで休憩', desc: '06:00–10:00 ソウル駅15番出口で無料送迎（4時間以上のパス）· カーテンで仕切られた一人用リクライナー、共用シャワールーム＆パウダールーム。' },
         { title: 'ホテルへ無料荷物配送', desc: '明洞・弘大・梨泰院・新村のホテルまで荷物を無料配送（4時間以上のパス）。' }
       ],
-      videoNote: 'このガイドは上の言語選択に合わせて切り替わります · 動画字幕：中国語',
+      videoNote: 'このガイドは上の言語選択に合わせて切り替わります · 動画字幕：英語',
       spaceTitle: '施設・空間',
       amenities: [
         'カーテンで仕切られたお一人様専用リクライナー睡眠エリア',
@@ -378,8 +378,8 @@
       + '    <span class="video-chip">' + ICONS.play + '<span>25s</span></span>'
       + '  </div>'
       + '  <div class="video-frame">'
-      + '    <video class="lounge-video" controls playsinline preload="metadata" poster="assets/lounge-poster.jpg" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
-      + '      <source src="assets/lounge-tour.mp4" type="video/mp4">'
+      + '    <video class="lounge-video" controls playsinline preload="metadata" poster="assets/lounge-poster.jpg?v=russell" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
+      + '      <source src="assets/lounge-tour.mp4?v=russell" type="video/mp4">'
       + '    </video>'
       + '  </div>'
       + '  <p class="video-summary">' + esc(T.videoSummary) + '</p>'
