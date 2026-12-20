@@ -24,3 +24,11 @@ Every submission posts `entry.<id>` fields to the `formResponse` endpoint with
 ## Live URL
 
 https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/field-survey/
+
+Hosted in the `crashinyongsan-tech/Transit-lounge-link-tree` repository (folder `field-survey/`),
+served by GitHub Pages.
+
+Note: the submission fetch uses `credentials: 'include'` because Google Forms now serves the
+"Allow Google Forms access to your necessary cookies" gate (HTTP 401) to cookieless POSTs.
+With credentials omitted the response is silently not recorded.
+
