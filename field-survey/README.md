@@ -21,6 +21,14 @@ Every submission posts `entry.<id>` fields to the `formResponse` endpoint with
   language shown on screen, so all four languages land in the same columns.
 - Q7-1 (`2027457243`), Q8-1 (`1758758452`), Q9 (`741072660`) are optional free-text fields.
 
+## Video assets
+
+- `assets/lounge-tour.mp4` — 25-second highlight tour (720×1280, H.264 + AAC, faststart, ~4.9 MB):
+  Incheon arrival → Seoul Station Exit 15 free pickup → lounge recliner / powder room → hotel luggage delivery.
+- `assets/lounge-poster.jpg` — poster frame extracted from the highlight video.
+- The `#video` section shows the player plus a 3-step lounge guide (EN / 繁體中文 / 简体中文 / 日本語)
+  that switches with the language tabs. Hero buttons jump to `#video` and `#survey`.
+
 ## Live URL
 
 https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/field-survey/

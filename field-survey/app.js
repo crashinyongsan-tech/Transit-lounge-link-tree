@@ -50,6 +50,16 @@
       tagline: 'Shower, rest and recharge between flights — in the heart of Yongsan, Seoul.',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 Free Pickup at Seoul Station Exit 15',
+      heroVideo: 'Watch 25s Video',
+      heroSurvey: 'Start 1-Min Survey',
+      videoTitle: '25-Second Lounge Tour',
+      videoSummary: 'Airport → Free Seoul Station Exit 15 pickup → Curtained recliner & shower → Free hotel luggage delivery',
+      videoSteps: [
+        { title: 'Book online or pay on site', desc: 'Reserve online at linktr.ee/transitlounge, or just walk in and pay at the lounge.' },
+        { title: 'Free pickup & lounge rest', desc: '06:00–10:00 free pickup at Seoul Station Exit 15 (4hr+ pass) · curtained single recliner, shared shower room & powder room.' },
+        { title: 'Free hotel luggage delivery', desc: 'We deliver your luggage to hotels in Myeongdong · Hongdae · Itaewon · Sinchon (4hr+ pass).' }
+      ],
+      videoNote: 'This guide follows the language you selected above · Video subtitles: Chinese',
       spaceTitle: 'Our Space',
       amenities: [
         'Private single recliner sleep area, separated by curtains for privacy',
@@ -103,6 +113,16 @@
       tagline: '轉機、候機之間，在首爾龍山好好淋浴、休息、充電。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 首爾站 15 號出口免費接送',
+      heroVideo: '觀看 25 秒影片',
+      heroSurvey: '開始 1 分鐘問卷',
+      videoTitle: '25 秒快速導覽',
+      videoSummary: '機場出發 → 首爾站 15 號出口免費接送 → 簾幕單人躺椅＆淋浴 → 酒店免費行李配送',
+      videoSteps: [
+        { title: '線上預約 / 現場付款', desc: '在 linktr.ee/transitlounge 線上預約，或直接到現場付款即可。' },
+        { title: '免費接送 & 貴賓室休息', desc: '06:00–10:00 首爾站 15 號出口免費接送（4 小時以上方案）· 簾幕隔開的單人躺椅、共用淋浴間＆化妝間。' },
+        { title: '酒店免費行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小時以上方案）。' }
+      ],
+      videoNote: '此導覽會依上方選擇的語言自動切換 · 影片字幕：中文',
       spaceTitle: '空間設施',
       amenities: [
         '以簾幕隔開的 1 人專屬躺椅睡眠區，保有私人空間',
@@ -156,6 +176,16 @@
       tagline: '转机、候机之间，在首尔龙山洗个热水澡、休息充电。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 首尔站 15 号出口免费接送',
+      heroVideo: '观看 25 秒视频',
+      heroSurvey: '开始 1 分钟问卷',
+      videoTitle: '25 秒快速导览',
+      videoSummary: '机场出发 → 首尔站 15 号出口免费接送 → 帘子隔开的单人躺椅＆淋浴 → 酒店免费行李配送',
+      videoSteps: [
+        { title: '线上预约 / 现场支付', desc: '在 linktr.ee/transitlounge 线上预约，或直接到现场支付。' },
+        { title: '免费接送 & 休息室休息', desc: '06:00–10:00 首尔站 15 号出口免费接送（4 小时以上套餐）· 帘子隔开的单人躺椅、共用淋浴间＆化妆间。' },
+        { title: '酒店免费行李配送', desc: '行李直接送到明洞 · 弘大 · 梨泰院 · 新村酒店（4 小时以上套餐）。' }
+      ],
+      videoNote: '此导览会随上方选择的语言自动切换 · 视频字幕：中文',
       spaceTitle: '空间设施',
       amenities: [
         '用帘子隔开的 1 人独立躺椅睡眠区，保护您的隐私',
@@ -209,6 +239,16 @@
       tagline: 'フライトの合間に、ソウル・龍山でシャワーと休息を。',
       address: '6F, Daedong Bldg, 154 Saechang-ro, Yongsan-gu, Seoul',
       pickup: '06:00–10:00 ソウル駅 15 番出口で無料送迎',
+      heroVideo: '25秒動画を見る',
+      heroSurvey: '1分アンケートを始める',
+      videoTitle: '25秒ラウンジツアー',
+      videoSummary: '空港から → ソウル駅15番出口で無料送迎 → カーテン付きリクライナー＆シャワー → ホテルへ無料荷物配送',
+      videoSteps: [
+        { title: 'オンライン予約／現地払い', desc: 'linktr.ee/transitlounge でオンライン予約、または現地でお支払いいただけます。' },
+        { title: '無料送迎 & ラウンジで休憩', desc: '06:00–10:00 ソウル駅15番出口で無料送迎（4時間以上のパス）· カーテンで仕切られた一人用リクライナー、共用シャワールーム＆パウダールーム。' },
+        { title: 'ホテルへ無料荷物配送', desc: '明洞・弘大・梨泰院・新村のホテルまで荷物を無料配送（4時間以上のパス）。' }
+      ],
+      videoNote: 'このガイドは上の言語選択に合わせて切り替わります · 動画字幕：中国語',
       spaceTitle: '施設・空間',
       amenities: [
         'カーテンで仕切られたお一人様専用リクライナー睡眠エリア',
@@ -267,7 +307,8 @@
     luggage: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="7" width="12" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M10 11v5"/><path d="M14 11v5"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>',
     ticket: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4Z"/><path d="M9 6v12" stroke-dasharray="2 3"/></svg>',
-    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>'
+    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5Z"/></svg>'
   };
 
   var AMENITY_ICONS = ['recliner', 'shower', 'vanity', 'luggage'];
@@ -321,6 +362,37 @@
       + '    <p class="hero-line">' + ICONS.pin + '<span>' + esc(T.address) + '</span></p>'
       + '    <p class="hero-line hero-pickup">' + ICONS.clock + '<span>' + esc(T.pickup) + '</span></p>'
       + '  </div>'
+      + '  <div class="hero-cta">'
+      + '    <a class="hero-btn hero-btn-primary" href="#video">' + ICONS.play + '<span>' + esc(T.heroVideo) + '</span></a>'
+      + '    <a class="hero-btn hero-btn-ghost" href="#survey"><span>' + esc(T.heroSurvey) + '</span>' + ICONS.arrow + '</a>'
+      + '  </div>'
+      + '</section>';
+  }
+
+  function videoHTML() {
+    var T = t();
+    return ''
+      + '<section class="video-card card" id="video" aria-labelledby="video-title">'
+      + '  <div class="video-head">'
+      + '    <h2 class="sec-title" id="video-title">' + esc(T.videoTitle) + '</h2>'
+      + '    <span class="video-chip">' + ICONS.play + '<span>25s</span></span>'
+      + '  </div>'
+      + '  <div class="video-frame">'
+      + '    <video class="lounge-video" controls playsinline preload="metadata" poster="assets/lounge-poster.jpg" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
+      + '      <source src="assets/lounge-tour.mp4" type="video/mp4">'
+      + '    </video>'
+      + '  </div>'
+      + '  <p class="video-summary">' + esc(T.videoSummary) + '</p>'
+      + '  <ol class="lounge-steps">'
+      + T.videoSteps.map(function (s, i) {
+          return ''
+            + '<li class="lounge-step">'
+            + '  <span class="step-num" aria-hidden="true">' + (i + 1) + '</span>'
+            + '  <div class="step-body"><p class="step-title">' + esc(s.title) + '</p><p class="step-desc">' + esc(s.desc) + '</p></div>'
+            + '</li>';
+        }).join('')
+      + '  </ol>'
+      + '  <p class="video-note">' + esc(T.videoNote) + '</p>'
       + '</section>';
   }
 
@@ -440,9 +512,10 @@
     var T = t();
     return ''
       + heroHTML()
+      + videoHTML()
       + spaceHTML()
       + priceHTML()
-      + '<section class="survey-head">'
+      + '<section class="survey-head" id="survey">'
       + '  <div class="survey-title-row"><h2 class="sec-title" id="survey-title">' + esc(T.surveyTitle) + '</h2>'
       + '  <span class="time-chip">' + ICONS.clock + '<span>' + esc(T.timeChip) + '</span></span></div>'
       + '  <p class="survey-sub">' + esc(T.surveySub) + '</p>'
@@ -480,12 +553,29 @@
     if (f) f.style.width = (count / REQUIRED.length * 100) + '%';
   }
 
+  var savedVideo = null;
+
   function render() {
     var T = t();
+    var oldVideo = app.querySelector('video.lounge-video');
+    if (oldVideo) {
+      savedVideo = { time: oldVideo.currentTime || 0, paused: oldVideo.paused };
+    }
     document.documentElement.lang = T.htmlLang;
     document.title = T.title;
     updateTabs();
     app.innerHTML = state.submitted ? doneHTML() : surveyHTML();
+    var newVideo = app.querySelector('video.lounge-video');
+    if (newVideo && savedVideo) {
+      var sv = savedVideo;
+      savedVideo = null;
+      var restore = function () {
+        if (sv.time > 0) { try { newVideo.currentTime = sv.time; } catch (e) {} }
+        if (!sv.paused) { var p = newVideo.play(); if (p && p.catch) p.catch(function () {}); }
+      };
+      if (newVideo.readyState >= 1) restore();
+      else newVideo.addEventListener('loadedmetadata', restore, { once: true });
+    }
     if (!state.submitted) updateProgress();
   }
 
