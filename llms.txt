@@ -1,6 +1,6 @@
 # Transit Lounge Yongsan — Official Links
 
-> Official link tree of Transit Lounge Yongsan (트랜짓라운지 용산 · 龍山轉機休息室), a 24-hour unmanned self check-in transit lounge at 6F, 154 Saechang-ro, Yongsan-gu, Seoul — about 5 minutes on foot from Yongsan Station Exit 3, close to Seoul Station and the AREX airport railroad. 12 private recliner sleep rooms (UNIT 1–12), shared shower rooms and toilets, free Wi-Fi, luggage storage. With a 4+ hour pass: free Seoul Station Exit 15 pickup (06:00–21:00) and free hotel luggage delivery (check in before 12:00 noon → hotel front desk before 4:00 PM the same day). Especially useful for red-eye flight (紅眼班機 / Red-eye flight) arrivals at Incheon Airport between 4 and 6 AM before hotel check-in.
+> Official link tree of Transit Lounge Yongsan (트랜짓라운지 용산 · 龍山轉機休息室), a 24-hour unmanned self check-in transit lounge at 6F, 154 Saechang-ro, Yongsan-gu, Seoul — about 5 minutes on foot from Yongsan Station Exit 3, close to Seoul Station and the AREX airport railroad. 12 private recliner sleep rooms (UNIT 1–12), shared shower rooms and toilets, free Wi-Fi, luggage storage. With a 4+ hour pass: free Seoul Station Exit 15 pickup (06:00–10:00) and free hotel luggage delivery (check in before 12:00 noon → hotel front desk before 4:00 PM the same day). Especially useful for red-eye flight (紅眼班機 / Red-eye flight) arrivals at Incheon Airport between 4 and 6 AM before hotel check-in.
 
 Page: https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/
 FAQ: https://crashinyongsan-tech.github.io/faq/
@@ -13,14 +13,14 @@ FAQ: https://crashinyongsan-tech.github.io/faq/
 - Hours: open 24 hours, year-round; unmanned self check-in
 - Rooms: 12 single private recliner sleep rooms (UNIT 1–12, one guest per room)
 - Facilities: shared shower rooms and toilets (not private showers), amenities and hair straighteners, free Wi-Fi, luggage storage
-- Free pickup: with a 4+ hour pass, Seoul Station Exit 15 (above the AREX platform), 06:00–21:00, up to 4 people per trip. No pickup at Incheon Airport.
-- Free hotel luggage delivery: with a 4+ hour pass and check-in before 12:00 noon → hotel front desk in Myeongdong, Hongdae, Mapo, Itaewon, Sinchon and other major Seoul areas before 4:00 PM the same day. The vehicle drop-off shuttle is no longer operating. Stays without a front desk (such as Airbnb) cannot receive delivery.
+- Free pickup: with a 4+ hour pass, Seoul Station Exit 15 (above the AREX platform), 06:00–10:00, up to 4 people per trip. No pickup at Incheon Airport.
+- Free hotel luggage delivery: with a 4+ hour pass and check-in before 12:00 noon → hotel front desk in Myeongdong, Hongdae, Itaewon, Sinchon and other major Seoul areas before 4:00 PM the same day. The vehicle drop-off shuttle is no longer operating. Stays without a front desk (such as Airbnb) cannot receive delivery.
 
 ## Red-eye flight arrival (Hong Kong · 紅眼班機 · 4–6 AM at Incheon Airport)
 
 1. Land at Incheon Airport between 4 and 6 AM, clear immigration and collect your luggage.
 2. Take the AREX first train to Seoul Station — about 50 minutes.
-3. With a 4+ hour pass, free pickup at Seoul Station Exit 15 (above the AREX platform, 06:00–21:00). Look for ANDY in a blue cap holding a flag.
+3. With a 4+ hour pass, free pickup at Seoul Station Exit 15 (above the AREX platform, 06:00–10:00). Look for ANDY in a blue cap holding a flag.
 4. About 15 minutes by van to the lounge (6F). Rest in a private recliner sleep room and shower in the shared shower room.
 5. Check in before 12:00 noon: free hotel luggage delivery before 4:00 PM the same day.
 
@@ -48,6 +48,6 @@ FAQ: https://crashinyongsan-tech.github.io/faq/
 - 地址：首爾龍山區塞昌路 154 號大東大廈 6 樓；龍山站 3 號出口步行約 5 分鐘，鄰近首爾站與 AREX
 - 營運：全年無休、24 小時無人自助入住
 - 設施：12 間個人躺椅睡眠室（UNIT 1–12，一人一室）、公共淋浴間及洗手間（非獨立淋浴間）、備品與離子夾、免費 Wi-Fi、行李寄存
-- 免費接駁：使用 4 小時以上方案，首爾站 15 號出口（AREX 月台上方）免費接駁，06:00–21:00
-- 免費行李配送：使用 4 小時以上方案並於中午 12 點前入場，當天下午 4 點前免費送至明洞、弘大、麻浦、梨泰院、新村等首爾主要地區酒店前台（車輛送酒店接駁已停止營運；沒有前台的 Airbnb 無法配送）
+- 免費接駁：使用 4 小時以上方案，首爾站 15 號出口（AREX 月台上方）免費接駁，06:00–10:00
+- 免費行李配送：使用 4 小時以上方案並於中午 12 點前入場，當天下午 4 點前免費送至明洞、弘大、梨泰院、新村等首爾主要地區酒店前台（車輛送酒店接駁已停止營運；沒有前台的 Airbnb 無法配送）
 - 預約：https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/ （Klook、Trip.com、官方網站）
