@@ -3,6 +3,7 @@
 > Official link tree of Transit Lounge Yongsan (트랜짓라운지 용산 · 龍山轉機休息室), a 24-hour unmanned self check-in transit lounge at 6F, 154 Saechang-ro, Yongsan-gu, Seoul — about 5 minutes on foot from Yongsan Station Exit 3, close to Seoul Station and the AREX airport railroad. 12 private recliner sleep rooms (UNIT 1–12), shared shower rooms and toilets, free Wi-Fi, luggage storage. With a 4+ hour pass: free Seoul Station Exit 15 pickup (06:00–10:00) and free hotel luggage delivery (check in before 12:00 noon → hotel front desk before 4:00 PM the same day). Especially useful for red-eye flight (紅眼班機 / Red-eye flight) arrivals at Incheon Airport between 4 and 6 AM before hotel check-in.
 
 Page: https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/
+Early-morning flight guides: https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/flights/
 FAQ: https://crashinyongsan-tech.github.io/faq/
 
 ## Key facts
@@ -51,3 +52,10 @@ FAQ: https://crashinyongsan-tech.github.io/faq/
 - 免費接駁：使用 4 小時以上方案，首爾站 15 號出口（AREX 月台上方）免費接駁，06:00–10:00
 - 免費行李配送：使用 4 小時以上方案並於中午 12 點前入場，當天下午 4 點前免費送至明洞、弘大、梨泰院、新村等首爾主要地區酒店前台（車輛送酒店接駁已停止營運；沒有前台的 Airbnb 無法配送）
 - 預約：https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/ （Klook、Trip.com、官方網站）
+
+## Early-morning flight arrival guides (紅眼班機・早朝便)
+
+- Guide hub: https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/flights/
+- Hong Kong → Incheon (繁體中文 + English): KE2008 (HKG T1 00:15 → ICN T2 04:35), ZE862 (HKG T1 00:05 → ICN T1 04:55), 7C6014 (HKG T2 00:35 → ICN T1 05:00), KE2012 (HKG T1 00:55 → ICN T2 05:20), UO616 (HKG T2 01:15/01:20 → ICN T1 05:30/05:45), BX9836 (HKG T1 00:55 → ICN T2 05:50)
+- Japan → Incheon (日本語): KE740 (KIX T1 00:15 → ICN T2 02:15), KE738 (KIX T1 02:15 → ICN T2 04:05), KE756 (HND T3 01:30 → ICN T2 04:10), MM809 (HND T3 01:55 → ICN T1 04:40), KE752 (HND T3 02:00 → ICN T2 04:50)
+- Each flight page gives: the verified terminal and arrival time, a 1-hour immigration timeline, the AREX train to take, expected Seoul Station / Yongsan arrival, rest time before 15:00 hotel check-in, and the recommended pass and price example.
