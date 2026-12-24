@@ -382,7 +382,7 @@
       + '    <span class="video-chip">' + ICONS.play + '<span>27s</span></span>'
       + '  </div>'
       + '  <div class="video-frame">'
-      + '    <video class="lounge-video" autoplay muted loop playsinline controls width="100%" style="width:100%" poster="assets/lounge-poster.jpg?v=russell2" width="720" height="1280" aria-label="' + esc(T.videoTitle) + '">'
+      + '    <video class="lounge-video" autoplay muted loop playsinline controls width="100%" style="width:100%" poster="assets/lounge-poster.jpg?v=russell2" oncanplay="this.muted=true;var p=this.play();if(p)p.catch(function(){})" height="1280" aria-label="' + esc(T.videoTitle) + '">'
       + '      <source src="https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/field-survey/assets/lounge-tour.mp4" type="video/mp4">'
       + '    </video>'
       + '  </div>'
