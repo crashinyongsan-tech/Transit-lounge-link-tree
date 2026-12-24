@@ -1,18 +1,20 @@
 /* Transit Lounge Yongsan · paper-card field survey (one card per screen).
  * Video autoplay + bilingual (Traditional Chinese / English) big tap buttons,
  * with a small Korean meaning under each card for the staff member holding
- * the phone. Submits to the existing Google Form endpoint; the full set of
- * answers is recorded as text in the q8_1 field with a [CARD] tag. */
+ * the phone. Submits a JSON record to a Google Apps Script web app (doPost)
+ * that appends it to the Google Sheet "응답" tab; the full set of answers is
+ * also recorded as text in the [CARD] record line. When a request fails
+ * (offline etc.) the record stays in a localStorage queue and is retried
+ * automatically (online event / every 15s / next page load). */
 (function () {
   'use strict';
 
-  var FORM_RESPONSE_URL =
-    'https://docs.google.com/forms/d/e/1FAIpQLScA6Eda0ArIJ-ckCCVbaF5HTypg6ly-pt0Nt2pnz4SrY_sZew/formResponse';
-  var ENTRIES = {
-    lang: '1972174791', q1: '107011121', q2: '12584747', q3: '801401442',
-    q4: '631730771', q5: '1896731704', q6: '183458948', q7: '1658972825',
-    q7_1: '2027457243', q8: '1108144487', q8_1: '1758758452', q9: '741072660'
-  };
+  var SUBMIT_URL =
+    'https://script.google.com/macros/s/AKfycbzUvcFNZbWrej1QPYXfdAGg061BvFlD2E0LSqOpH_bD5WVTY-twyjjjoXqcRvvvHWcO/exec';
+  var SHEET_URL =
+    'https://docs.google.com/spreadsheets/d/1JA-adMh5-pwgolxo47VVnjDdMgPVjA8ztQCb6jaGooY/edit';
+  var QUEUE_KEY = 'tly-field-survey-v1-queue';
+  var SENT_KEY = 'tly-field-survey-v1-sent';
 
   // Each option: [Traditional Chinese, English, Korean (small), recorded value]
   var STEPS = [
@@ -125,6 +127,9 @@
   var answers = {};
   var step = 0; // index into STEPS; STEPS.length = price card; -1 = thanks
   var submitted = false;
+  var sending = false;
+  var lastSentAt = null;
+  var lastError = false;
 
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -143,35 +148,101 @@
       ' | Q4 Interest=' + (a.interest || '');
   }
 
+  function readStore(key, fallback) {
+    try {
+      var v = JSON.parse(localStorage.getItem(key));
+      return v == null ? fallback : v;
+    } catch (e) { return fallback; }
+  }
+
+  function writeStore(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* ignore */ }
+  }
+
+  function newId() {
+    return 'fs-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
+  }
+
+  function getQueue() {
+    var q = readStore(QUEUE_KEY, []);
+    return Array.isArray(q) ? q : [];
+  }
+
+  function saveQueue(q) { writeStore(QUEUE_KEY, q); }
+
+  function updateSendStatus() {
+    var el = document.getElementById('sendStatus');
+    if (!el) return;
+    var q = getQueue();
+    if (!q.length) {
+      el.textContent = lastSentAt ? '✓ 已傳送至 Google Sheet · 구글 시트 저장됨' : '';
+      return;
+    }
+    if (sending) {
+      el.textContent = '⏳ 正在傳送… · Google Sheet로 전송 중 (' + q.length + ')';
+    } else if (lastError) {
+      el.textContent = '📱 已存在這支手機 · 待傳送 ' + q.length + ' 件 · 전송 대기 ' + q.length + '건';
+    } else {
+      el.textContent = '⏳ 準備傳送… · 전송 준비 ' + q.length + '건';
+    }
+  }
+
+  function flushQueue() {
+    if (sending) return;
+    var q = getQueue();
+    if (!q.length) { updateSendStatus(); return; }
+    sending = true;
+    updateSendStatus();
+    var item = q[0];
+    fetch(SUBMIT_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(item)
+    }).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (j) {
+        if (!r.ok || !j || j.ok !== true) throw new Error('send failed ' + r.status);
+        return j;
+      });
+    }).then(function () {
+      var rest = getQueue().filter(function (x) { return x && x.id !== item.id; });
+      saveQueue(rest);
+      var sent = readStore(SENT_KEY, []);
+      if (!Array.isArray(sent)) sent = [];
+      sent.push({ id: item.id, at: new Date().toISOString() });
+      if (sent.length > 50) sent = sent.slice(-50);
+      writeStore(SENT_KEY, sent);
+      lastSentAt = new Date();
+      lastError = false;
+      sending = false;
+      if (rest.length) flushQueue(); else updateSendStatus();
+    }).catch(function () {
+      lastError = true;
+      sending = false;
+      updateSendStatus();
+    });
+  }
+
   function submit() {
     if (submitted) return;
     submitted = true;
-    var fd = new FormData();
-    function put(key, value) {
-      if (value) fd.append('entry.' + ENTRIES[key], value);
-    }
-    // Legacy required fields of the existing form (kept valid as before).
-    put('lang', 'ZH-TW');
-    put('q1', 'Leisure / Travel');
-    put('q2', 'First time in Korea');
-    put('q3', 'Incheon Arrival · Early Morning (04:00–08:00)');
-    put('q4', answers.where === 'Jjimjilbang' ? 'Jjimjilbang / Sauna' :
-      answers.where === 'Stay at the airport' ? 'Wait at the airport' :
-      answers.where === 'Cafe or restaurant' ? 'Café / Convenience store' :
-      'Hotel early check-in / luggage drop');
-    put('q5', answers.want === 'Take a shower' ? 'Shower' :
-      answers.want === 'Sleep for a while' ? 'Private recliner sleep area' :
-      answers.want === 'Makeup and hair' ? 'Hair & makeup' :
-      answers.want === 'Drop my luggage' ? 'Luggage storage' : 'Shower');
-    put('q6', answers.interest === 'Yes, I would' ? "Wouldn't come without it" : 'Nice to have');
-    put('q7', '₩25,000–35,000');
-    put('q7_1', '3 hours');
-    put('q8', answers.interest === 'No, thanks' ? 'No, I don’t need it' : 'Yes, I would use it');
-    put('q9', 'No, thanks');
-    // Full card answers as one text record.
-    put('q8_1', recordText());
-    fetch(FORM_RESPONSE_URL, { method: 'POST', mode: 'no-cors', body: fd })
-      .catch(function () { /* fire-and-forget, as before */ });
+    var completed = !(answers.greet && answers.greet !== 'Yes, sure');
+    var payload = {
+      id: newId(),
+      type: 'card',
+      lang: 'ZH-TW+EN',
+      consent: answers.greet || '',
+      nationality: completed ? (answers.nationality || '') : '',
+      where: completed ? (answers.where || '') : '',
+      want: completed ? (answers.want || '') : '',
+      search: completed ? (answers.search || []).slice() : [],
+      interest: completed ? (answers.interest || '') : '',
+      completed: completed,
+      record: recordText()
+    };
+    var q = getQueue();
+    q.push(payload);
+    saveQueue(q);
+    flushQueue();
   }
 
   function videoHtml() {
@@ -239,17 +310,20 @@
       html += '<section class="card price-card">' + PRICE.html +
         '<p class="ko">' + esc(PRICE.ko) + '</p>' +
         '<p class="sent">✓ 已記錄 · Saved · 기록 완료</p>' +
+        '<p class="send-status" id="sendStatus"></p>' +
         '<button type="button" class="next-btn" id="restartBtn">重新開始 Restart · 처음부터</button>' +
         '</section>';
     } else {
       html += '<section class="card"><h2 class="card-title">謝謝你！</h2>' +
         '<p class="card-sub">Thank you! Have a great trip. ✈️</p>' +
         '<p class="ko">감사합니다! 즐거운 여행 되세요.</p>' +
+        '<p class="send-status" id="sendStatus"></p>' +
         '<button type="button" class="next-btn" id="restartBtn">重新開始 Restart · 처음부터</button>' +
         '</section>';
     }
     app.innerHTML = html;
     bindVideo();
+    updateSendStatus();
     window.scrollTo(0, 0);
 
     var s2 = STEPS[step];
@@ -291,6 +365,10 @@
     });
   }
 
-  window.__fieldSurvey = { answers: answers, recordText: recordText };
+  window.addEventListener('online', function () { flushQueue(); });
+  setInterval(function () { if (getQueue().length) flushQueue(); }, 15000);
+  flushQueue();
+
+  window.__fieldSurvey = { answers: answers, recordText: recordText, getQueue: getQueue, flushQueue: flushQueue, SUBMIT_URL: SUBMIT_URL, SHEET_URL: SHEET_URL };
   render();
 })();

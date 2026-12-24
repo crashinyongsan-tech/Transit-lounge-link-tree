@@ -96,6 +96,7 @@ body {
 }
 .contacts b { font-size: 26px; letter-spacing: .3px; }
 .sent { margin-top: 22px; font-size: 17px; font-weight: 700; color: #b9f5cd; }
+.send-status { margin: 8px 2px 0; font-size: 15px; font-weight: 700; line-height: 1.5; color: #d8f3ff; opacity: .95; min-height: 1em; }
 @media (max-width: 420px) {
   .card-title { font-size: 30px; }
   .opt-text b { font-size: 24px; }
