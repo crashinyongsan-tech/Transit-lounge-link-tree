@@ -38,7 +38,7 @@
     q8: ['Want to use it on this trip', 'Definitely next time I visit Korea', 'Would consider if price/schedule fits', 'Probably not']
   };
 
-  var REQUIRED = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8'];
+  EN_VALUES.nq1 = ['Go sightseeing right away', 'Cafe or restaurant', 'Wait at the airport', 'Jjimjilbang (sauna) or capsule hotel', 'Hotel early check-in', 'Not sure yet']; EN_VALUES.nq2 = ['Knew about it', "Didn't know"]; EN_VALUES.nq3 = ['HK$100 or less', 'HK$100-150', 'HK$150-200', "I wouldn't use it"]; var REQUIRED = ['nq1', 'nq2', 'nq3'];
   var LANGS = ['EN', 'ZH-TW', 'ZH-CN', 'JA'];
   var BOOKING_URL = 'https://linktr.ee/transitlounge';
 
@@ -302,7 +302,7 @@
   };
 
   // ---- Icons --------------------------------------------------------------
-  var ICONS = {
+  I18N.EN.q.nq1={title:'Where will you go until hotel check-in?',opts:['Go sightseeing right away','Cafe or restaurant','Wait at the airport','Jjimjilbang (sauna) or capsule hotel','Hotel early check-in','Not sure yet']}; I18N.EN.q.nq2={title:"Did you know there is an hourly space near Seoul Station where you can shower and sleep?",opts:['Knew about it',"Didn't know"]}; I18N.EN.q.nq3={title:'How much would you pay for 3 hours?',opts:['HK$100 or less','HK$100-150','HK$150-200',"I wouldn't use it"]}; I18N['ZH-TW'].q.nq1={title:'入住飯店前，您會去哪裡？',opts:['直接去觀光','咖啡廳・餐廳','在機場等待','汗蒸幕・膠囊旅館','飯店提早入住','還不確定']}; I18N['ZH-TW'].q.nq2={title:'您知道首爾站附近有可以淋浴和睡覺的計時空間嗎？',opts:['知道','不知道']}; I18N['ZH-TW'].q.nq3={title:'3 小時多少錢您會使用？',opts:['HK$100 以下','HK$100-150','HK$150-200','不會使用']}; I18N['ZH-CN'].q.nq1={title:'入住酒店前，您会去哪里？',opts:['直接去观光','咖啡厅・餐厅','在机场等待','汗蒸幕・胶囊酒店','酒店提前入住','还不确定']}; I18N['ZH-CN'].q.nq2={title:'您知道首尔站附近有可以淋浴和睡觉的计时空间吗？',opts:['知道','不知道']}; I18N['ZH-CN'].q.nq3={title:'3 小时多少钱您会使用？',opts:['HK$100 以下','HK$100-150','HK$150-200','不会使用']}; I18N.JA.q.nq1={title:'ホテルのチェックインまで、どこへ行きますか？',opts:['すぐに観光へ','カフェ・レストラン','空港で待つ','チムジルバン・カプセルホテル','ホテルのアーリーチェックイン','まだ決めていない']}; I18N.JA.q.nq2={title:'ソウル駅近くに、シャワーを浴びて眠れる時間制の空間があることを知っていましたか？',opts:['知っていた','知らなかった']}; I18N.JA.q.nq3={title:'3時間でいくらなら利用しますか？',opts:['HK$100以下','HK$100-150','HK$150-200','利用しない']}; var ICONS = {
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>',
     clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>',
     recliner: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17v-4.5A2.5 2.5 0 0 1 7.5 10h1A2.5 2.5 0 0 1 11 12.5V14h5.5a2.5 2.5 0 0 1 2.5 2.5V17"/><path d="M3 17h18"/><path d="M6.5 17v2"/><path d="M17.5 17v2"/></svg>',
@@ -341,16 +341,7 @@
   }
 
   // ---- Templates ----------------------------------------------------------
-  var RADIO_QS = [
-    { key: 'q1', num: '1' },
-    { key: 'q2', num: '2' },
-    { key: 'q3', num: '3' },
-    { key: 'q4', num: '4' },
-    { key: 'q5', num: '5' },
-    { key: 'q6', num: '6' },
-    { key: 'q7', num: '7', extra: 'q7_1' },
-    { key: 'q8', num: '8', extra: 'q8_1' }
-  ];
+  var RADIO_QS = [{ key: 'nq1', num: '1' }, { key: 'nq2', num: '2' }, { key: 'nq3', num: '3' }];
 
   function heroHTML() {
     var T = t();
@@ -538,7 +529,7 @@
       + '</section>'
       + '<form id="survey-form" novalidate>'
       + RADIO_QS.map(radioCardHTML).join('')
-      + q9HTML()
+     
       + '  <p class="req-note">' + esc(T.requiredNote) + '</p>'
       + '  <p class="form-error" id="form-error" role="alert" hidden></p>'
       + '  <button type="submit" class="submit-btn" id="submit-btn">' + esc(T.submit) + '</button>'
@@ -619,116 +610,4 @@
     updateProgress();
   }
 
-  function buildFormData() {
-    var fd = new FormData();
-    fd.append('entry.' + ENTRIES.lang, state.lang);
-    REQUIRED.forEach(function (q) {
-      fd.append('entry.' + ENTRIES[q], EN_VALUES[q][state.answers[q]]);
-    });
-    ['q7_1', 'q8_1', 'q9'].forEach(function (q) {
-      var v = String(state.answers[q] || '').trim();
-      if (v) fd.append('entry.' + ENTRIES[q], v);
-    });
-    return fd;
-  }
-
-  function handleSubmit() {
-    if (state.submitting) return;
-    var T = t();
-    var missing = REQUIRED.filter(function (q) {
-      return typeof state.answers[q] !== 'number';
-    });
-    var err = document.getElementById('form-error');
-
-    if (missing.length) {
-      state.errors = missing;
-      missing.forEach(function (q) {
-        var card = app.querySelector('.q[data-q="' + q + '"]');
-        if (card) card.classList.add('missing');
-      });
-      if (err) {
-        err.hidden = false;
-        err.textContent = T.requiredError;
-      }
-      var first = app.querySelector('.q[data-q="' + missing[0] + '"]');
-      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      return;
-    }
-
-    state.submitting = true;
-    var btn = document.getElementById('submit-btn');
-    if (btn) {
-      btn.disabled = true;
-      btn.textContent = T.submitting;
-    }
-    if (err) err.hidden = true;
-
-    var fd = buildFormData();
-    fetch(FORM_RESPONSE_URL, { method: 'POST', mode: 'no-cors', credentials: 'include', body: fd })
-      .then(function () {
-        state.submitting = false;
-        state.submitted = true;
-        state.errors = [];
-        render();
-        window.scrollTo(0, 0);
-      })
-      .catch(function () {
-        state.submitting = false;
-        if (btn) {
-          btn.disabled = false;
-          btn.textContent = t().submit;
-        }
-        if (err) {
-          err.hidden = false;
-          err.textContent = t().formError;
-        }
-      });
-  }
-
-  // ---- Events -------------------------------------------------------------
-  langTabs.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      setLang(btn.dataset.lang);
-    });
-  });
-
-  // Keyboard navigation across language tabs (left / right arrows).
-  document.getElementById('langtabs').addEventListener('keydown', function (e) {
-    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    var idx = LANGS.indexOf(state.lang);
-    var next = e.key === 'ArrowRight' ? (idx + 1) % LANGS.length : (idx - 1 + LANGS.length) % LANGS.length;
-    setLang(LANGS[next]);
-    var target = langTabs.filter(function (b) { return b.dataset.lang === LANGS[next]; })[0];
-    if (target) target.focus();
-  });
-
-  app.addEventListener('click', function (e) {
-    var opt = e.target.closest ? e.target.closest('.opt') : null;
-    if (opt) selectOption(opt.dataset.q, Number(opt.dataset.i));
-  });
-
-  app.addEventListener('input', function (e) {
-    var inp = e.target.closest ? e.target.closest('[data-text]') : null;
-    if (inp) state.answers[inp.dataset.text] = inp.value;
-  });
-
-  app.addEventListener('submit', function (e) {
-    if (e.target && e.target.id === 'survey-form') {
-      e.preventDefault();
-      handleSubmit();
-    }
-  });
-
-  // Expose for testing / debugging.
-  window.__fieldSurvey = {
-    state: state,
-    EN_VALUES: EN_VALUES,
-    ENTRIES: ENTRIES,
-    FORM_RESPONSE_URL: FORM_RESPONSE_URL,
-    setLang: setLang,
-    render: render
-  };
-
-  // ---- Boot ---------------------------------------------------------------
-  render();
-})();
+  function buildFormData() { var fd = new FormData(); var a = state.answers; function put(key, val) { if (val != null && val !== '') fd.append(ENTRIES[key], val); } function en(key) { var i = a[key]; return (i != null && EN_VALUES[key]) ? EN_VALUES[key][i] : ''; } /* 3-question survey mapped onto the legacy Google Form: nq1 -> q4 (closest option), nq3 -> q8 (price interest), and the exact 3 answers are written to the q8_1 text field as the source of truth. Legacy required fields with no new equivalent (q1,q2,q3,q5,q6,q7) get fixed placeholder values so Google accepts the submission; ignore them for [3Q] rows and update the Google Form to remove them. */ var q4map = ['Other', EN_VALUES.q4[2], EN_VALUES.q4[1], EN_VALUES.q4[0], EN_VALUES.q4[3], 'Other']; put('q1', EN_VALUES.q1[3]); put('q2', EN_VALUES.q2[0]); put('q3', EN_VALUES.q3[2]); put('q4', q4map[a.nq1]); put('q5', EN_VALUES.q5[0]); put('q6', EN_VALUES.q6[1]); put('q7', EN_VALUES.q7[1]); put('q8', a.nq3 === 3 ? EN_VALUES.q8[3] : EN_VALUES.q8[2]); put('q8_1', '[3Q] Q1=' + en('nq1') + ' | Q2=' + en('nq2') + ' | Q3=' + en('nq3')); put('language', state.lang); return fd; })();
