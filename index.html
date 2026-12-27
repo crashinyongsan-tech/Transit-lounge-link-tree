@@ -373,6 +373,40 @@
     white-space:nowrap;
   }
 
+  /* ---------- partner perks (UYO eSIM) ---------- */
+
+  .perks{margin:26px 0 0;min-width:0}
+  .perks .links{margin-top:12px}
+
+  .card.partner .ico{
+    display:grid;
+    place-items:center;
+    width:34px;
+    height:34px;
+    margin-top:1px;
+    border-radius:10px;
+    background:var(--accent-soft);
+    color:var(--accent-ink);
+    box-shadow:inset 0 0 0 1px rgba(15,23,42,.07);
+  }
+  .card.partner .ico svg{width:19px;height:19px}
+
+  .tag{
+    display:inline-block;
+    margin-bottom:7px;
+    padding:3px 10px;
+    border-radius:999px;
+    background:var(--accent-soft);
+    border:1px solid var(--accent-strong);
+    color:var(--accent-ink);
+    font-family:var(--font-ui);
+    font-size:.76rem;
+    font-weight:800;
+    letter-spacing:.04em;
+    line-height:1.3;
+    white-space:nowrap;
+  }
+
   .txt{min-width:0}
   .name{
     display:block;
@@ -641,8 +675,9 @@
     .head{grid-column:1;grid-row:1}
     .langbar{grid-column:1;grid-row:2;margin-top:24px}
     .links{grid-column:2;grid-row:1 / span 2;margin-top:0;gap:13px}
-    .support{grid-column:2;grid-row:3;margin-top:24px}
-    .foot{grid-column:2;grid-row:4;margin-top:18px}
+    .perks{grid-column:2;grid-row:3;margin-top:24px}
+    .support{grid-column:2;grid-row:4;margin-top:24px}
+    .foot{grid-column:2;grid-row:5;margin-top:18px}
 
     h1 .l1{font-size:clamp(3rem,4.8vw,4rem)}
     .intro{font-size:1.04rem}
@@ -882,6 +917,35 @@
 
   </main>
 
+  <section class="perks" aria-labelledby="perks-title">
+    <div class="support-head">
+      <h2 id="perks-title" data-i18n="perksTitle">Travel Essentials</h2>
+      <span class="sub" data-i18n="perksSub">Partner perk — eSIM for Korea</span>
+    </div>
+
+    <div class="links">
+      <a class="card partner" id="uyo" href="https://www.uyosim.com/en/esim/south-korea?promo=YONGSAN10&amp;ref=yongsan&amp;utm_source=yongsan_linktree" rel="noopener sponsored">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.6 3.5h6.9l3.9 3.9v12a1.2 1.2 0 0 1-1.2 1.2H6.6a1.2 1.2 0 0 1-1.2-1.2V4.7a1.2 1.2 0 0 1 1.2-1.2Z"/>
+            <path d="M13.5 3.5v3.9h3.9"/>
+            <path d="M9.4 11.9a3.8 3.8 0 0 1 5.2 0"/>
+            <path d="M10.9 14.2a1.6 1.6 0 0 1 2.2 0"/>
+            <circle cx="12" cy="16.5" r=".7" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="txt">
+          <span class="tag">Code: YONGSAN10</span>
+          <span class="name">UYO eSIM · 10% OFF</span>
+          <span class="desc" data-i18n="uyo">10% off Korea eSIM on US$10+ · Code YONGSAN10 · No app needed, instant QR by email</span>
+        </span>
+        <span class="go" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5 15.5 12 9 18.5"/></svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
   <section class="support" aria-labelledby="support-title">
     <div class="support-head">
       <h2 id="support-title">Info &amp; Support</h2>
@@ -1007,6 +1071,9 @@
         klook: "Same-Day & Weekends · Apple Pay & Overseas Cards",
         tripBadge: "⭐ Recommended",
         tripcom: "Instant Booking · Alipay · WeChat Pay · Overseas Cards",
+        perksTitle: "Travel Essentials",
+        perksSub: "Partner perk — eSIM for Korea",
+        uyo: "10% off Korea eSIM on US$10+ · Code YONGSAN10 · No app needed, instant QR by email",
         note: "4+ hour pass includes free Seoul Station pickup & hotel luggage delivery",
         supportSub: "Chat with us — tap a channel",
         copied: "Copied: crashinyongsan",
@@ -1020,6 +1087,9 @@
         klook: "当日・週末にも対応 · Apple Pay・海外カード可",
         tripBadge: "⭐ おすすめ",
         tripcom: "即時予約 · Alipay・WeChat Pay・海外カード可",
+        perksTitle: "旅行の準備",
+        perksSub: "パートナー特典 — 韓国eSIM",
+        uyo: "韓国eSIMがUS$10以上で10% OFF · コード YONGSAN10 · アプリ不要、メールで即QR受取",
         note: "4時間以上の利用券にはソウル駅の無料お迎えとホテルへの荷物配送が含まれます",
         supportSub: "お問い合わせ — タップでチャット",
         copied: "コピーしました: crashinyongsan",
@@ -1033,6 +1103,9 @@
         klook: "适合当天与周末 · 支持 Apple Pay 与海外卡",
         tripBadge: "⭐ 推荐",
         tripcom: "即时预约 · 支付宝·微信支付·全球卡",
+        perksTitle: "旅行必备",
+        perksSub: "合作伙伴优惠 — 韩国 eSIM",
+        uyo: "韩国 eSIM 满 US$10 享 9 折 · 优惠码 YONGSAN10 · 免下载 App，邮箱即时收 QR Code",
         note: "4小时以上套餐含首尔站免费接机与酒店行李配送",
         supportSub: "联系我们 — 点击即可聊天",
         copied: "已复制: crashinyongsan",
@@ -1046,6 +1119,9 @@
         klook: "당일·주말에도 좋아요 · Apple Pay·해외 카드 결제",
         tripBadge: "⭐ 추천",
         tripcom: "즉시 예약 · 알리페이·위챗페이·해외 카드 결제",
+        perksTitle: "여행 준비",
+        perksSub: "제휴 혜택 — 한국 eSIM",
+        uyo: "한국 eSIM US$10 이상 10% 할인 · 코드 YONGSAN10 · 앱 설치 없이 이메일로 즉시 QR",
         note: "4시간 이상 이용권은 서울역 무료 픽업·호텔 짐 배송 포함",
         supportSub: "문의 채널 — 누르면 바로 연결",
         copied: "복사했어요: crashinyongsan",
@@ -1063,6 +1139,13 @@
     var tripcom = document.getElementById('tripcom');
     var TRIPCOM_HREF = "https://www.trip.com/things-to-do/detail/110808587/";
     var CTRIP_HREF = "https://huodong.ctrip.com/things-to-do/detail/110808587";
+    var uyo = document.getElementById('uyo');
+    var UYO_HREFS = {
+      en: "https://www.uyosim.com/en/esim/south-korea?promo=YONGSAN10&ref=yongsan&utm_source=yongsan_linktree",
+      ja: "https://www.uyosim.com/ja/esim/south-korea?promo=YONGSAN10&ref=yongsan&utm_source=yongsan_linktree",
+      zh: "https://www.uyosim.com/zh-Hant/esim/south-korea?promo=YONGSAN10&ref=yongsan&utm_source=yongsan_linktree",
+      ko: "https://www.uyosim.com/en/esim/south-korea?promo=YONGSAN10&ref=yongsan&utm_source=yongsan_linktree"
+    };
     var toastTimer = null;
     var current = 'en';
 
@@ -1093,6 +1176,7 @@
         tabs[j].setAttribute('aria-pressed', on ? 'true' : 'false');
       }
       if (tripcom) tripcom.setAttribute('href', lang === 'zh' ? CTRIP_HREF : TRIPCOM_HREF);
+      if (uyo) uyo.setAttribute('href', UYO_HREFS[lang] || UYO_HREFS.en);
       root.lang = lang;
     }
 
