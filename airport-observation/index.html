@@ -49,7 +49,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:500 14px/1.55 "Noto Sans KR
 #ov [lang|=zh] button{font-family:inherit}
 #gp{--w:min(100vw,560px);--h:clamp(170px,35vh,calc(var(--w)*.64));max-width:560px;min-height:100%;margin:auto;padding-bottom:14px}
 .vw{position:relative;height:var(--h);overflow:hidden;background:var(--d)}
-.vw img{position:absolute;left:0;top:0;width:100%;height:auto;transform-origin:0 0;will-change:transform,opacity}.vw img.first{height:100%;object-fit:cover}
+.vw img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;object-position:center;background:var(--d);transform:none!important;transform-origin:0 0;will-change:transform,opacity}.vw img.first{height:100%;object-fit:cover}
 #mine{position:absolute;right:6px;top:6px;z-index:2;width:44px;min-height:44px;padding:0;background:#0009;color:#fff;font-size:20px}
 
 #cap{background:var(--d);padding:6px 12px 7px;min-height:52px;font-size:min(20px,5.6vw);font-weight:900;line-height:1.25}#cap small{display:block;font-size:14px;font-weight:700;color:var(--l)}
