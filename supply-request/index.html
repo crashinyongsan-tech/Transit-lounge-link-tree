@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>비품 구매 요청 · Supply Request | CrashInn · Transit Lounge</title>
+<meta name="description" content="크래쉬인 · 트랜짓라운지 비품 구매 요청 — 사진을 탭해서 고르고 10초 만에 제출하세요. Tap photos to request supplies.">
+<meta name="theme-color" content="#122244">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="비품 요청">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23122244'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' fill='%23E8FF00' font-family='Arial, sans-serif'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+<div class="app" id="app">
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">CrashInn · Transit Lounge</p>
+      <h1>비품 구매 요청 <span class="h1-en">Supply Request</span></h1>
+      <p class="hero-sub">사진을 탭해서 고르고 10초 만에 제출 · Tap photos, then submit</p>
+    </div>
+  </header>
+
+  <main class="wrap" id="formView">
+
+    <!-- 1. 요청자 -->
+    <section class="step" id="stepRequester" aria-labelledby="hRequester">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">1</span>
+        <h2 id="hRequester">요청자 <span class="en">Requester</span></h2>
+        <span class="req-tag">필수 · Required</span>
+      </div>
+      <div class="chip-row" id="requesterChips" role="radiogroup" aria-labelledby="hRequester"></div>
+      <div class="other-name hidden" id="otherNameWrap">
+        <input id="otherName" type="text" maxlength="30" autocomplete="off" placeholder="이름을 적어 주세요 / Your name (optional)">
+      </div>
+    </section>
+
+    <!-- 2. 장소 -->
+    <section class="step" id="stepLocation" aria-labelledby="hLocation">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">2</span>
+        <h2 id="hLocation">어디서 쓰나요? <span class="en">Where is it for?</span></h2>
+        <span class="req-tag">필수 · Required</span>
+      </div>
+      <div class="loc-tabs" id="locationTabs" role="radiogroup" aria-labelledby="hLocation">
+        <button class="loc-tab" type="button" role="radio" aria-checked="false" data-loc="lounge">
+          <span class="loc-emoji" aria-hidden="true">🛋️</span>
+          <span class="loc-title">Transit Lounge</span>
+          <span class="loc-sub">트랜짓라운지 · 라운지</span>
+        </button>
+        <button class="loc-tab" type="button" role="radio" aria-checked="false" data-loc="gh">
+          <span class="loc-emoji" aria-hidden="true">🏠</span>
+          <span class="loc-title">CrashInn GH</span>
+          <span class="loc-sub">게스트하우스 · 게하</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. 품목 -->
+    <section class="step" id="stepItems" aria-labelledby="hItems">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">3</span>
+        <h2 id="hItems">필요한 품목 <span class="en">Tap photos to select</span></h2>
+        <span class="count-pill" id="itemCountPill" hidden>0</span>
+      </div>
+
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25 1.41-1.41-4.25-4.24A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z" fill="currentColor"/></svg>
+        <input id="searchInput" type="search" placeholder="품목 검색 / Search items" autocomplete="off" aria-label="품목 검색 / Search items">
+      </div>
+
+      <p class="pick-hint" id="pickHint">먼저 위에서 장소를 골라 주세요.<span>Pick a location above first.</span></p>
+      <div class="grid" id="itemGrid"></div>
+      <p class="empty-search hidden" id="emptySearch">찾는 품목이 없어요. 아래 <b>목록에 없는 새 상품</b>에 적어 주세요.<span>Can’t find it? Add it under “New Item” below.</span></p>
+    </section>
+
+    <!-- 4. 수량 메모 -->
+    <section class="step" id="stepMemo" aria-labelledby="hMemo">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">4</span>
+        <h2 id="hMemo">수량 메모 <span class="en">Qty / note</span></h2>
+        <span class="opt-tag">선택 · Optional</span>
+      </div>
+      <textarea id="qtyMemo" rows="2" maxlength="300" placeholder="예) 탐사수 2박스, 각티슈 1박스&#10;e.g. 2 boxes of water, 1 box of tissue"></textarea>
+    </section>
+
+    <!-- 4-2. 목록에 없는 새 상품 -->
+    <section class="step newitem" id="stepNewItem" aria-labelledby="hNewItem">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">＋</span>
+        <h2 id="hNewItem">목록에 없는 새 상품 <span class="must">(쿠팡 링크 또는 사진 필수!)</span></h2>
+      </div>
+      <p class="newitem-en">New Item (Link or photo required)</p>
+      <p class="newitem-note">목록에 없는 상품은 구매 링크(쿠팡 등)를 붙여 넣거나, 사진이 있으면 단톡방에 함께 올려 주세요!<span>Please paste a link (Coupang, etc.) or share a photo in the group chat for unlisted items.</span></p>
+
+      <label class="field" for="newItemName">
+        <span class="field-label">새 상품명 / 수량 <em>New item name &amp; qty</em></span>
+        <input id="newItemName" type="text" maxlength="120" autocomplete="off" placeholder="예) 물티슈 캡형 10팩">
+      </label>
+      <label class="field" for="newItemLink">
+        <span class="field-label">상품 링크 (쿠팡 등) 또는 사진 링크 <em>Product link or photo URL</em></span>
+        <input id="newItemLink" type="text" inputmode="url" maxlength="400" autocomplete="off" placeholder="https://...">
+      </label>
+      <label class="checkline" for="newItemPhotoShared">
+        <input id="newItemPhotoShared" type="checkbox">
+        <span>사진은 단톡방에 함께 올렸어요 <em>Photo shared in the group chat</em></span>
+      </label>
+    </section>
+
+    <!-- 5. 긴급도 -->
+    <section class="step" id="stepUrgency" aria-labelledby="hUrgency">
+      <div class="step-head">
+        <span class="step-no" aria-hidden="true">5</span>
+        <h2 id="hUrgency">얼마나 급한가요? <span class="en">Urgency</span></h2>
+        <span class="req-tag">필수 · Required</span>
+      </div>
+      <div class="urgency-row" id="urgencyChips" role="radiogroup" aria-labelledby="hUrgency"></div>
+    </section>
+
+    <footer class="foot">
+      <p>문의는 단톡방에 · <span>Questions? Message the group chat.</span></p>
+    </footer>
+  </main>
+
+  <!-- 하단 고정 제출 바 -->
+  <div class="submitbar" id="submitBar">
+    <div class="submitbar-inner">
+      <div class="bar-info">
+        <strong id="barCount">선택한 품목 0개</strong>
+        <span id="barSub">Transit Lounge · tap photos above</span>
+      </div>
+      <button class="submit-btn" id="submitBtn" type="button">제출하기 <span>Submit</span></button>
+    </div>
+  </div>
+
+  <!-- 제출 전 확인 시트 -->
+  <div class="sheet-backdrop hidden" id="confirmBackdrop">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <div class="sheet-grip" aria-hidden="true"></div>
+      <h3 id="confirmTitle">이대로 요청할까요? <span>Send this request?</span></h3>
+      <div class="confirm-body" id="confirmBody"></div>
+      <div class="sheet-actions">
+        <button class="btn-ghost" id="confirmCancel" type="button">다시 고르기</button>
+        <button class="btn-primary" id="confirmSend" type="button">제출하기 <span>Send</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 완료 화면 -->
+  <section class="success hidden" id="successView" aria-live="polite">
+    <div class="success-card">
+      <div class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="34" height="34"><path d="M9.2 16.4 5 12.2l1.5-1.5 2.7 2.7 8.3-8.3L19 6.6z" fill="#fff"/></svg>
+      </div>
+      <h2>요청이 접수됐어요!</h2>
+      <p class="success-en">Request sent!</p>
+      <div class="success-meta" id="successMeta"></div>
+      <ul class="success-list" id="successList"></ul>
+      <button class="btn-primary wide" id="againBtn" type="button">추가 요청하기 <span>New request</span></button>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+</div>
+
+<script src="./items.js?v=1"></script>
+<script src="./app.js?v=1"></script>
+</body>
+</html>
